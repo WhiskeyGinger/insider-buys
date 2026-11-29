@@ -7,6 +7,12 @@ Posts to Discord when a company's CEO, CFO, president, chair, director or 10% ow
 - 🔥 flags when 2+ insiders bought the same stock within 30 days.
 - 🗓️ flags trades made under a pre-scheduled 10b5-1 plan (less meaningful).
 
+## Picture cards
+Each alert carries an Odds & Ends picture card (`cardkit.py`, the same file is used in every scanner repo). It shows
+the amount, who bought (CEO, CFO, director…), the company, price and shares, how much they now own, and a gold
+"N INSIDERS" flag for cluster buys. Headless Chrome (preinstalled on GitHub's runners) draws it. If drawing or the
+upload fails, the normal text alert goes out. Set the variable `DISCORD_PICK_IMAGES` to `off` for text only.
+
 ## Track record
 Every posted insider buy alert is paper-tracked in `track.py`, which is kept identical in insider-buys and congress-trades:
 - The entry is the closing price on the day the alert was posted, which is what a member could have bought at.
