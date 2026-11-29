@@ -36,6 +36,7 @@ jobs:
           PING_ROLE_ID: ${{ vars.PING_ROLE_ID || '1575983076838735904' }}
           SEC_CONTACT: ${{ secrets.SEC_CONTACT || vars.SEC_CONTACT }}
           MIN_VALUE: ${{ vars.MIN_VALUE || '100000' }}
+          DISCORD_PICK_IMAGES: ${{ vars.DISCORD_PICK_IMAGES || 'on' }}   # Odds & Ends picture card on each alert (off: text only)
           SCOREBOARD_WEBHOOK_URL: ${{ secrets.SCOREBOARD_WEBHOOK_URL }}   # optional; the track record goes to the alerts channel otherwise
           MODE: ${{ inputs.mode || 'run' }}
         run: python insiders.py

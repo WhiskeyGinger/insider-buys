@@ -172,9 +172,47 @@ HOW_TO_READ=('**How to read this**\n'
              '• Insiders sell for many reasons, but usually buy for one: they think the price will go up. Several insiders buying (🔥) is a stronger sign.\n'
              '• It is not a guarantee. Insiders can be wrong, and filings arrive up to 2 business days after the trade. Not financial advice.')
 
-def message(embeds):
+CARD_H=610   # picture-card height in pixels
+
+def short_role(o):
+    """'Chief Executive Officer' -> 'CEO' for the picture card headline."""
+    t=(o.get('title') or '').lower()
+    for keys,label in ((('chief executive','ceo'),'CEO'),(('chief financial','cfo'),'CFO'),(('chief operating','coo'),'COO'),
+                       (('president',),'President'),(('chair',),'Chair'),(('founder',),'Founder')):
+        if any(k in t for k in keys): return label
+    if o.get('officer'): return 'Officer'
+    if o.get('director'): return 'Director'
+    if o.get('ten_pct'): return '10% owner'
+    return 'Insider'
+
+def card_html(b, filed, cluster):
+    """Odds & Ends picture card for one insider buy (cardkit). Plain text only: no emoji (the runner may lack the font)."""
+    import cardkit as K
+    e=K.esc; i,o=b['issuer'],b['owner']
+    name=o['name'].title() if o['name'].isupper() else o['name']
+    when=nice_date(b['first_date']) if b['first_date']==b['last_date'] else '%s–%s'%(nice_date(b['first_date']),nice_date(b['last_date']))
+    price='$%.2f%s'%(b['avg_price'],' avg' if b['trades']>1 else '')
+    if b['after'] and b['after']>b['shares']: owns,more='NOW OWNS %s SHARES'%'{:,.0f}'.format(b['after']),'+%d%% MORE THAN BEFORE'%round(100*b['shares']/(b['after']-b['shares']))
+    elif b['after']: owns,more='NOW OWNS %s SHARES'%'{:,.0f}'.format(b['after']),'A NEW POSITION'
+    else: owns,more='OPEN-MARKET PURCHASE','THEIR OWN MONEY, AT THE MARKET PRICE'
+    if b['plan']: more='PRE-SCHEDULED 10b5-1 PLAN · A WEAKER SIGNAL'
+    right=('<div class="num gold m">%d insiders</div><div class="note m">bought in %d days</div>'%(cluster,CLUSTER_DAYS)) if cluster>=2 else ''
+    body=('<div class="ghost">%s</div>'%e(i['ticker'])+
+          '<div class="row"><div class="badge m">%s</div><div class="kind">%s bought</div><div class="when">Traded %s</div></div>'%(e(money(b['value'])),e(short_role(o)),e(when))+
+          '<div class="sub">%s%s</div>'%(e(i['name']),(' (%s)'%e(i['ticker'])) if i['ticker'] else '')+
+          '<div class="box"><div style="min-width:0"><div class="big">%s</div><div class="src m">%s</div></div><div><div class="num grn m">%s</div><div class="note m">%s shares</div></div></div>'%(
+              e(name.upper()),e(role(o).upper()),e(price),e('{:,.0f}'.format(b['shares'])))+
+          '<div class="box"><div style="min-width:0"><div class="big" style="font-size:30px">%s</div><div class="src m">%s</div></div><div>%s</div></div>'%(e(owns),e(more),right))
+    bg='linear-gradient(112deg,#0b3d0b 0%,#0a1f0a 46%,#2a2008 54%,#0a0d08 100%)' if cluster>=2 else None
+    return K.page(body,'INSIDER BUYS','%d INSIDERS'%cluster if cluster>=2 else 'OPEN-MARKET BUY',bg=bg,height=CARD_H,foot_left='SEC Form 4 · filed %s'%nice_date(filed))
+
+def message(embeds, cards=None):
+    """Up to 9 alert embeds plus the how-to-read note. `cards` (picture-card HTML, one per alert embed) rides along as
+    '_cards'; deliver() renders and attaches them when DISCORD_PICK_IMAGES=on and strips them otherwise."""
     es=embeds[:9]; es.append({'description':HOW_TO_READ,'color':9807270})
-    return {'username':'Insider Buy Alerts','allowed_mentions':{'parse':[]},'embeds':es}
+    m={'username':'Insider Buy Alerts','allowed_mentions':{'parse':[]},'embeds':es}
+    if cards: m['_cards']=list(cards[:9])
+    return m
 
 
 PING_ROLE_ID=os.environ.get('PING_ROLE_ID','').strip()   # 🔔 role members pick in onboarding; pinged on each post
@@ -184,8 +222,18 @@ def with_ping(payload):
         payload=dict(payload,content=('<@&%s> '%PING_ROLE_ID)+(payload.get('content') or ''),allowed_mentions={'parse':[],'roles':[PING_ROLE_ID]})
     return payload
 
-def deliver(hook, payload, opener=urllib.request.urlopen, sleep=time.sleep, attempts=3):
-    payload=with_ping(payload)
+def deliver(hook, payload, opener=urllib.request.urlopen, sleep=time.sleep, attempts=3, render=None):
+    """Post one message. With picture cards on, each alert embed gets its card attached; if rendering or the upload
+    fails, the same message goes out as plain text (role ping kept)."""
+    payload=with_ping(payload); cards=payload.get('_cards'); payload={k:v for k,v in payload.items() if k!='_cards'}
+    import cardkit
+    if cards and cardkit.enabled():
+        files=[]; es=[dict(x) for x in payload['embeds']]
+        for n,page in enumerate(cards):
+            if n>=len(es)-1 or not page: continue
+            name='insider-%d.png'%n; path=(render or cardkit.render)(page,name,CARD_H)
+            if path: files.append((name,path)); es[n]['image']={'url':'attachment://'+name}
+        if files and cardkit.post_files(hook,dict(payload,embeds=es),files,opener,sleep,attempts,'InsiderBuyAlerts/1.0'): return True
     url=hook+('&' if '?' in hook else '?')+'wait=true'
     for a in range(attempts):
         try:
@@ -210,7 +258,8 @@ def run(hook, now=None, fetch=None, send=deliver, state_path=STATE_PATH, max_fil
         if '<entry' not in body: break   # past the end of the feed (pages also hold non-Form-4 filings, so count raw entries)
     rep['feed_entries']=len(entries)
     fresh=[(a,c,l) for a,c,l in entries if a not in state['seen']][:max_filings]; rep['new_filings']=len(fresh)
-    out=[]; track_rows=[]
+    out=[]; track_rows=[]; cards=[]
+    import cardkit; pictures=cardkit.enabled()
     for acc,cik,link in fresh:
         folder=ARCHIVE%(cik,acc.replace('-',''))
         try:
@@ -226,11 +275,12 @@ def run(hook, now=None, fetch=None, send=deliver, state_path=STATE_PATH, max_fil
             url=folder+acc+'-index.htm'
             state['buys'].append({'at':now.isoformat(),'owner':b['owner']['name'],'cik':b['issuer']['cik'],'ticker':b['issuer']['ticker'],'value':b['value'],
                                   'company':b['issuer']['name'],'role':role(b['owner']),'date':b.get('last_date'),'url':url})
-            out.append(embed(b,now.date().isoformat(),url,cluster_count(state,b['issuer']['ticker'],b['issuer']['cik'],now)))
+            cl=cluster_count(state,b['issuer']['ticker'],b['issuer']['cik'],now)
+            out.append(embed(b,now.date().isoformat(),url,cl)); cards.append(card_html(b,now.date().isoformat(),cl) if pictures else None)
             track_rows.append(state['buys'][-1])
     rep['tracked']=[]
     for i in range(0,len(out),9):
-        if send(hook,message(out[i:i+9])):
+        if send(hook,message(out[i:i+9],cards[i:i+9] if pictures else None)):
             rep['posted']+=len(out[i:i+9])
             for b in track_rows[i:i+9]: rep['tracked'].append(track_row(b))
         else:
@@ -259,7 +309,7 @@ def recap_data(state, now, days=HISTORY_DAYS):
 def sample(now):
     b={'issuer':{'cik':'1','name':'Example Industries','ticker':'EXMP'},'owner':{'name':'Jane Example','director':False,'officer':True,'ten_pct':False,'title':'Chief Executive Officer'},
        'co_owners':[],'shares':40000,'value':1.2e6,'avg_price':30.0,'after':250000,'first_date':'2026-11-24','last_date':'2026-11-24','trades':1,'plan':False}
-    m=message([embed(b,'2026-11-26','https://www.sec.gov/',3)])
+    m=message([embed(b,'2026-11-26','https://www.sec.gov/',3)],[card_html(b,'2026-11-26',3)])
     m['embeds'][0]['title']='🧪 SAMPLE — '+m['embeds'][0]['title']
     m['content']='🧪 **Sample with a made-up company** — this is what real alerts look like.'
     return m
