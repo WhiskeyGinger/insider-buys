@@ -7,6 +7,16 @@ Posts to Discord when a company's CEO, CFO, president, chair, director or 10% ow
 - 🔥 flags when 2+ insiders bought the same stock within 30 days.
 - 🗓️ flags trades made under a pre-scheduled 10b5-1 plan (less meaningful).
 
+## Track record
+Every posted insider buy alert is paper-tracked in `track.py`, which is kept identical in insider-buys and congress-trades:
+- The entry is the closing price on the day the alert was posted, which is what a member could have bought at.
+- Results are taken after **1 week, 30 days and 90 days** and compared with the S&P 500 (SPY) over the same days.
+- Prices come from Yahoo's free chart API, with Stooq as a fallback. They are checked once a day after the 3 PM Central close.
+- One **📊 track record** message in the channel edits itself after each daily update (pin it). Optional secret
+  `SCOREBOARD_WEBHOOK_URL` sends it to another channel.
+- The record is never pruned. It lives in the workflow cache (`.state/track.json`) and is copied to the `data` branch
+  (`track.json`), which restores it if the cache is lost.
+
 **Research only — not investment advice.**
 
 ## Setup

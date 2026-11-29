@@ -210,7 +210,7 @@ def run(hook, now=None, fetch=None, send=deliver, state_path=STATE_PATH, max_fil
         if '<entry' not in body: break   # past the end of the feed (pages also hold non-Form-4 filings, so count raw entries)
     rep['feed_entries']=len(entries)
     fresh=[(a,c,l) for a,c,l in entries if a not in state['seen']][:max_filings]; rep['new_filings']=len(fresh)
-    out=[]
+    out=[]; track_rows=[]
     for acc,cik,link in fresh:
         folder=ARCHIVE%(cik,acc.replace('-',''))
         try:
@@ -227,10 +227,24 @@ def run(hook, now=None, fetch=None, send=deliver, state_path=STATE_PATH, max_fil
             state['buys'].append({'at':now.isoformat(),'owner':b['owner']['name'],'cik':b['issuer']['cik'],'ticker':b['issuer']['ticker'],'value':b['value'],
                                   'company':b['issuer']['name'],'role':role(b['owner']),'date':b.get('last_date'),'url':url})
             out.append(embed(b,now.date().isoformat(),url,cluster_count(state,b['issuer']['ticker'],b['issuer']['cik'],now)))
+            track_rows.append(state['buys'][-1])
+    rep['tracked']=[]
     for i in range(0,len(out),9):
-        if send(hook,message(out[i:i+9])): rep['posted']+=len(out[i:i+9])
+        if send(hook,message(out[i:i+9])):
+            rep['posted']+=len(out[i:i+9])
+            for b in track_rows[i:i+9]: rep['tracked'].append(track_row(b))
+        else:
+            for b in track_rows[i:i+9]: b['unsent']=True             # never counted in the track record
     rep['requests']=getattr(fetch,'calls',None)
     save_state(state,now,state_path); return rep
+
+def track_row(b):
+    """A posted buy for the track record (track.py). The id is the filing URL plus the insider, so a backfill never adds it twice."""
+    return {'id':'%s|%s'%(b.get('url'),b.get('owner')),'ticker':b.get('ticker'),'posted':str(b.get('at',''))[:10],
+            'who':'%s, %s'%(b.get('role') or 'Insider',b.get('company') or ''),'detail':money(b.get('value') or 0),'url':b.get('url')}
+
+def track_backfill(state):
+    return [track_row(b) for b in state.get('buys',[]) if b.get('url') and b.get('ticker') and not b.get('unsent')]
 
 def recap_data(state, now, days=HISTORY_DAYS):
     """Posted buys from the last `days` days, for the weekly recap (published to this repo's `data` branch).
@@ -263,7 +277,12 @@ def main():
     if not hook: sys.exit('DISCORD_WEBHOOK_URL is not set (Settings → Secrets and variables → Actions)')
     if not os.environ.get('SEC_CONTACT'): print('warning: SEC_CONTACT not set; the SEC may refuse requests without a contact e-mail')
     if mode=='sample': ok=deliver(hook,sample(dt.datetime.now(dt.timezone.utc))); print('sample delivered' if ok else 'sample failed'); sys.exit(0 if ok else 1)
-    rep=run(hook); print(json.dumps(rep))
+    rep=run(hook); tracked=rep.pop('tracked',[]); print(json.dumps(rep))
+    import track
+    led=track.load(); added=track.add(led,tracked+track_backfill(load_state()))
+    tr=track.daily(led,dt.datetime.now(dt.timezone.utc),os.environ.get('SCOREBOARD_WEBHOOK_URL') or hook,'📊 Insider buys: track record','insider buy',
+                   username='Insider Buy Alerts')
+    track.save(led); print(json.dumps({'track_added':added,**tr}))
     Path('recap.json').write_text(json.dumps(recap_data(load_state(),dt.datetime.now(dt.timezone.utc)),indent=1,sort_keys=True))
     if rep['errors'] and not rep['feed_entries']: sys.exit('Could not read the SEC feed: '+'; '.join(rep['errors'][:3]))
 if __name__=='__main__': main()
