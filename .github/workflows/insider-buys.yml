@@ -24,12 +24,19 @@ jobs:
           path: .state
           key: insider-state-${{ github.run_id }}
           restore-keys: insider-state-
+      - name: Restore the track record from the data branch if the cache lost it
+        run: |
+          [ -f .state/track.json ] && exit 0
+          mkdir -p .state
+          git fetch -q --depth=1 origin data 2>/dev/null && git show origin/data:track.json > .state/track.json 2>/dev/null || rm -f .state/track.json
+          [ -f .state/track.json ] && echo "restored track.json" || echo "no saved track record yet"
       - name: Scan SEC Form 4 filings
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           PING_ROLE_ID: ${{ vars.PING_ROLE_ID || '1575983076838735904' }}
           SEC_CONTACT: ${{ secrets.SEC_CONTACT || vars.SEC_CONTACT }}
           MIN_VALUE: ${{ vars.MIN_VALUE || '100000' }}
+          SCOREBOARD_WEBHOOK_URL: ${{ secrets.SCOREBOARD_WEBHOOK_URL }}   # optional; the track record goes to the alerts channel otherwise
           MODE: ${{ inputs.mode || 'run' }}
         run: python insiders.py
       - uses: actions/cache/save@v4
@@ -37,15 +44,17 @@ jobs:
         with:
           path: .state
           key: insider-state-${{ github.run_id }}
-      - name: Publish weekly-recap data
+      - name: Publish weekly-recap data and the track record
         if: success() && (inputs.mode || 'run') == 'run'
         env:
           TOKEN: ${{ github.token }}
         run: |
           [ -f recap.json ] || exit 0
+          [ -f .state/track.json ] && cp .state/track.json track.json
           curl -sf https://raw.githubusercontent.com/${{ github.repository }}/data/recap.json -o /tmp/old.json || true
-          cmp -s recap.json /tmp/old.json && { echo "recap data unchanged"; exit 0; }
-          d=$(mktemp -d); cp recap.json "$d"/; cd "$d"
-          git init -q -b data && git add recap.json
+          curl -sf https://raw.githubusercontent.com/${{ github.repository }}/data/track.json -o /tmp/old_track.json || true
+          cmp -s recap.json /tmp/old.json && { [ ! -f track.json ] || cmp -s track.json /tmp/old_track.json; } && { echo "data unchanged"; exit 0; }
+          d=$(mktemp -d); cp recap.json "$d"/; [ -f track.json ] && cp track.json "$d"/; cd "$d"
+          git init -q -b data && git add recap.json $( [ -f track.json ] && echo track.json )
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Update weekly recap data"
           git push -qf "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" data

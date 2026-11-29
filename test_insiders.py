@@ -60,6 +60,13 @@ class Run(unittest.TestCase):
         self.assertIn('🔥 **2 insiders** bought ACME',e[1]['description'])
         self.assertEqual(I.run('H',NOW,self.fetch,self.send,self.p)['posted'],0)
         r=I.recap_data(I.load_state(self.p),NOW)['buys']; self.assertEqual([(b['ticker'],b['role'],b['insiders']) for b in r],[('ACME','Chief Executive Officer',2),('ACME','Director',2)])
+    def test_track_record_rows_for_posted_buys(self):
+        r=I.run('H',NOW,self.fetch,self.send,self.p); self.assertEqual(len(r['tracked']),2)
+        self.assertEqual(r['tracked'][0]['posted'],NOW.date().isoformat())
+        back=I.track_backfill(I.load_state(self.p)); self.assertEqual(sorted(b['id'] for b in back),sorted(a['id'] for a in r['tracked']))
+    def test_failed_send_is_not_tracked(self):
+        self.send=lambda h,m: False; self.assertEqual(I.run('H',NOW,self.fetch,self.send,self.p)['tracked'],[])
+        self.assertEqual(I.track_backfill(I.load_state(self.p)),[])
     def test_small_and_junior_buys_skipped(self):
         self.docs['000190000126000010']=form4(shares='100',price='10')
         self.docs['000190000226000003']=form4(owner='X',title='VP Sales',shares='10000',price='50')
