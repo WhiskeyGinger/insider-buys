@@ -23,6 +23,12 @@ CLUSTER_DAYS=30
 REQUEST_GAP=0.15                    # ~7 requests/second, under the SEC's 10/s limit
 TOP_TITLES=('chief executive','ceo','chief financial','cfo','president','chair','chief operating','coo','founder')
 
+
+def _who(name=None):
+    """House-style webhook identity (Odds & Ends cast avatar + name)."""
+    import cardkit
+    return cardkit.identity('insider', name)
+
 def ua():
     contact=os.environ.get('SEC_CONTACT','').strip()
     return {'User-Agent':'InsiderBuyAlerts/1.0 %s'%(contact or 'contact-not-set'),'Accept-Encoding':'identity'}
@@ -210,7 +216,7 @@ def message(embeds, cards=None):
     """Up to 9 alert embeds plus the how-to-read note. `cards` (picture-card HTML, one per alert embed) rides along as
     '_cards'; deliver() renders and attaches them when DISCORD_PICK_IMAGES=on and strips them otherwise."""
     es=embeds[:9]; es.append({'description':HOW_TO_READ,'color':9807270})
-    m={'username':'Insider Buy Alerts','allowed_mentions':{'parse':[]},'embeds':es}
+    m={**_who(),'allowed_mentions':{'parse':[]},'embeds':es}
     if cards: m['_cards']=list(cards[:9])
     return m
 
@@ -331,7 +337,7 @@ def main():
     import track
     led=track.load(); added=track.add(led,tracked+track_backfill(load_state()))
     tr=track.daily(led,dt.datetime.now(dt.timezone.utc),os.environ.get('SCOREBOARD_WEBHOOK_URL') or hook,'📊 Insider buys: track record','insider buy',
-                   username='Insider Buy Alerts')
+                   username=_who()['username'])
     track.save(led); print(json.dumps({'track_added':added,**tr}))
     Path('recap.json').write_text(json.dumps(recap_data(load_state(),dt.datetime.now(dt.timezone.utc)),indent=1,sort_keys=True))
     if rep['errors'] and not rep['feed_entries']: sys.exit('Could not read the SEC feed: '+'; '.join(rep['errors'][:3]))
