@@ -1,4 +1,4 @@
-"""Odds & Ends picture cards: one shared look for every scanner's Discord alerts.
+"""Odds & Ends picture cards: one shared look for every scanner's Discord alerts (house style v2, Dec 2026).
 
 The same file is copied into each scanner repo; keep the copies identical. A card is HTML inside the brand frame
 (logo mark, ODDS & ENDS wordmark, a channel tag, a pill on the right). Headless Chrome turns it into a PNG; Chrome
@@ -11,7 +11,17 @@ import html, json, os, shutil, subprocess, tempfile, time, urllib.error, urllib.
 from pathlib import Path
 
 W, H = 1000, 560
-GREEN, GOLD, INK, MUTED = '#8BFF2E', '#F2C230', '#0c0f0a', '#aab3a3'
+GREEN, GOLD, INK, MUTED, EMBER = '#8BFF2E', '#F2C230', '#0c0f0a', '#aab3a3', '#FF7A59'
+GOLD_INT = 0xF2C230            # embed side color for every scanner
+
+# The cast: one avatar per scanner (brand/avatars in WhiskeyGinger/prediction-contest, public).
+AVATAR_BASE = 'https://raw.githubusercontent.com/WhiskeyGinger/prediction-contest/main/brand/avatars/'
+CAST = {'analyst': 'Kalshi Picks', 'whale': 'Whale Watch', 'frog': 'Meme Radar', 'insider': 'Insider Buys',
+        'capitol': 'Congress Trades', 'gamer': 'Free Games', 'jackpot': 'Lottery Value', 'clock': 'Crunch Time'}
+
+def identity(who, name=None):
+    """Webhook username + avatar for one member of the cast: {'username': 'Odds & Ends · Insider Buys', 'avatar_url': ...}."""
+    return {'username': 'Odds & Ends · ' + (name or CAST.get(who, who)), 'avatar_url': AVATAR_BASE + who + '.png'}
 
 def esc(s): return html.escape(str(s if s is not None else ''))
 
@@ -30,8 +40,8 @@ CSS = '''
 *{box-sizing:border-box}html,body{margin:0;background:transparent}
 body{font-family:Inter,"Helvetica Neue",Arial,"Liberation Sans","DejaVu Sans",sans-serif}
 .m{font-family:"JetBrains Mono","DejaVu Sans Mono","Liberation Mono",monospace}
-.card{width:%(w)dpx;height:%(h)dpx;position:relative;overflow:hidden;border-radius:28px;padding:40px 52px;color:#fff;background:%(bg)s}
-.card:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 20%% 0%%,rgba(139,255,46,.10),transparent 60%%),radial-gradient(700px 400px at 100%% 100%%,rgba(242,194,48,.10),transparent 60%%)}
+.card{width:%(w)dpx;height:%(h)dpx;position:relative;overflow:hidden;border-radius:28px;padding:40px 52px;color:#fff;background:%(bg)s;border:2px solid rgba(242,194,48,.45)}
+.card:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(139,255,46,.035) 0 2px,transparent 2px 16px)}
 .card>*{position:relative}
 .ghost{position:absolute;font-weight:800;font-size:200px;letter-spacing:-6px;opacity:.07;top:50px;right:40px;white-space:nowrap}
 .top{display:flex;align-items:center;justify-content:space-between}
@@ -48,19 +58,35 @@ body{font-family:Inter,"Helvetica Neue",Arial,"Liberation Sans","DejaVu Sans",sa
 .big{font-weight:800;font-size:38px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .src{letter-spacing:3px;color:var(--muted);font-size:19px;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .num{font-weight:700;font-size:42px;text-align:right;white-space:nowrap}.note{color:var(--muted);font-size:21px;text-align:right;margin-top:4px;white-space:nowrap}
-.grn{color:var(--green)}.gold{color:var(--gold)}.red{color:#ff6b6b}
+.grn{color:var(--green)}.gold{color:var(--gold)}.red{color:%(ember)s}
+.ctx{color:var(--muted);font-size:22px;letter-spacing:2px;margin-top:34px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.head{font-weight:800;font-size:74px;letter-spacing:-1.5px;line-height:1.02;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.line{color:#d8ddd2;font-size:26px;margin-top:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tiles{position:absolute;left:52px;right:52px;bottom:78px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tile{background:#141a12;border-radius:16px;padding:16px 20px}.tile .k{color:var(--muted);font-size:17px;letter-spacing:2px}.tile .v{font-weight:700;font-size:38px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .foot{position:absolute;left:52px;right:52px;bottom:30px;display:flex;justify-content:space-between;color:var(--muted);font-size:19px;letter-spacing:1px}
 '''
 
 def page(body, tag, pill='', bg=None, height=H, foot_left='', foot_right='Not financial advice'):
     """A full card: brand header (logo mark, wordmark, `tag`, `pill`), then `body` (already-escaped HTML), then a footer."""
-    bg = bg or 'linear-gradient(112deg,#0b3d0b 0%,#0a1f0a 46%,#111a0c 54%,#0a0d08 100%)'
-    css = CSS % dict(green=GREEN, gold=GOLD, ink=INK, muted=MUTED, w=W, h=height, bg=bg)
+    bg = bg or INK
+    css = CSS % dict(green=GREEN, gold=GOLD, ink=INK, muted=MUTED, ember=EMBER, w=W, h=height, bg=bg)
     pill_html = '<div class="pill m">%s</div>' % esc(pill) if pill else ''
     return ('<!doctype html><html><head><meta charset="utf-8"><style>%s</style></head><body><div class="card">'
             '<div class="top"><div class="brand"><div class="mark">O&amp;E</div><div class="word">ODDS <span>&amp;</span> ENDS</div>'
             '<div class="tag m">%s</div></div>%s</div>%s<div class="foot m"><span>%s</span><span>%s</span></div></div></body></html>'
             % (css, esc(tag), pill_html, body, esc(foot_left), esc(foot_right)))
+
+def standard(tag, ctx, head, line, tiles, pill='', foot_left='Paper-tracked · Not a guarantee', foot_right='', bg=None):
+    """The house-style card: context line, one big headline, one plain-English line, up to three number tiles.
+    tiles: [(label, value, tone)] with tone '' / 'up' (green ▲) / 'down' (ember ▼); the arrow is added for you."""
+    t = []
+    for k, v, tone in list(tiles)[:3]:
+        cls, arrow = {'up': ('grn', '▲ '), 'down': ('red', '▼ ')}.get(tone, ('', ''))
+        t.append('<div class="tile"><div class="k m">%s</div><div class="v m %s">%s%s</div></div>' % (esc(k), cls, arrow, esc(v)))
+    body = ('<div class="ctx m">%s</div><div class="head">%s</div><div class="line">%s</div><div class="tiles">%s</div>'
+            % (esc(ctx), esc(head), esc(line), ''.join(t)))
+    return page(body, tag, pill, bg=bg, foot_left=foot_left, foot_right=foot_right)
 
 def chrome():
     for c in (os.environ.get('CHROME_PATH'), 'google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser'):
