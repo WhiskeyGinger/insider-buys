@@ -77,3 +77,17 @@ class Run(unittest.TestCase):
     def test_sample_labelled(self): self.assertTrue(I.sample(NOW)['embeds'][0]['title'].startswith('🧪 SAMPLE'))
 
 if __name__=='__main__': unittest.main()
+
+
+class WhyLine(unittest.TestCase):
+    def b(self, **kw):
+        base = {'owner': {'name': 'JANE DOE', 'title': 'Chief Executive Officer', 'officer': True}, 'value': 250000, 'plan': False}
+        base.update(kw); return base
+
+    def test_reasons(self):
+        import insiders as I
+        self.assertIn('the CEO knows the business best', I.why_line(self.b(), 1))
+        self.assertIn('3 insiders buying the same stock', I.why_line(self.b(), 3))
+        self.assertIn('pre-scheduled', I.why_line(self.b(plan=True), 3))
+        self.assertIn('A big bet', I.why_line(self.b(value=2_500_000), 1))
+        self.assertTrue(I.why_line(self.b(), 1).startswith('💡 **Why it matters:**'))

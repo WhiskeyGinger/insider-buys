@@ -157,6 +157,16 @@ def nice_date(iso):
     try: d=dt.date.fromisoformat(iso); return d.strftime('%b ')+str(d.day)
     except (TypeError,ValueError): return iso or '?'
 
+def why_line(b, cluster):
+    """💡 Why it matters: one plain-English sentence for beginners (2026-12-07). Wording only."""
+    who=short_role(b['owner']); v=b.get('value') or 0
+    if b.get('plan'): reason='it was pre-scheduled months ago (10b5-1 plan), so it says less than a fresh buy'
+    elif cluster>=2: reason='%d insiders buying the same stock is one of the strongest signs they think it\'s cheap'%cluster
+    elif who in ('CEO','CFO','President','Chair','Founder'): reason='the %s knows the business best and is betting their own money on it'%who
+    else: reason='insiders usually buy for one reason: they think the price will go up'
+    size=' A big bet: %s.'%money(v) if v>=1_000_000 else ''
+    return '💡 **Why it matters:** %s.%s A clue, not a guarantee.'%(reason,size)
+
 def embed(b, filed, url, cluster):
     i,o=b['issuer'],b['owner']; tk=' (%s)'%i['ticker'] if i['ticker'] else ''
     lines=['👤 **%s** — %s'%(o['name'].title() if o['name'].isupper() else o['name'],role(o))]
@@ -170,6 +180,7 @@ def embed(b, filed, url, cluster):
     elif b['after']: lines.append('📈 Now owns %s shares (new position)'%'{:,.0f}'.format(b['after']))
     if cluster>=2: lines.append('🔥 **%d insiders** bought %s in the last %d days'%(cluster,i['ticker'] or 'this stock',CLUSTER_DAYS))
     if b['plan']: lines.append('🗓️ Pre-scheduled (10b5-1 plan), a weaker signal')
+    lines.append(why_line(b,cluster))
     lines.append('👉 [SEC filing](%s)'%url)
     return {'title':'🕵️ INSIDER BUY · %s%s'%(i['name'],tk),'description':'\n'.join(lines),'color':3066993 if cluster<2 else 15105570}
 
