@@ -96,8 +96,9 @@ def page(body, tag, pill='', bg=None, height=H, foot_left='', foot_right='Not fi
     note = ' · '.join(x for x in (str(foot_left or ''), str(foot_right or '')) if x)
     return ('<!doctype html><html><head><meta charset="utf-8"><style>%s</style></head><body><div class="card">'
             '<div class="top"><div class="brand">%s<div class="word">ODDS <span>&amp;</span> ENDS</div>'
-            '<div class="tag m">%s</div></div>%s</div>%s<div class="foot m"><span>%s</span>%s</div>%s</div></body></html>'
-            % (css, MARK, esc(tag), pill_html, body, esc(note), SIGNATURE, POUR))
+            '<div class="tag m">%s</div></div>%s</div>%s<div class="foot m"><span%s>%s</span>%s</div>%s</div></body></html>'
+            % (css, MARK, esc(tag), pill_html, body, ' style="font-size:16px;letter-spacing:0"' if len(note) > 50 else '',
+               esc(note), SIGNATURE, POUR))
 
 def standard(tag, ctx, head, line, tiles, pill='', foot_left='Paper-tracked · Not a guarantee', foot_right='', bg=None):
     """The house-style card: context line, one big headline, one plain-English line, up to three number tiles.
