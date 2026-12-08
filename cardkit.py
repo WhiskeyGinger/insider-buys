@@ -13,6 +13,25 @@ from pathlib import Path
 W, H = 1000, 560
 GREEN, GOLD, INK, MUTED, EMBER = '#8BFF2E', '#F2C230', '#0c0f0a', '#aab3a3', '#FF7A59'
 GOLD_INT = 0xF2C230            # embed side color for every scanner
+AMBER = '#E0962B'              # Whisk3y's signature color (whiskey amber)
+
+# Whisk3y's signature (Dec 2026): the owner's mark on every card. A W3 monogram replaces the O&E mark, a signed
+# "WHISK3Y" stamp with a whiskey tumbler sits bottom right, and an amber "pour line" runs along the bottom edge.
+# Pure HTML/SVG (no emoji, no web fonts) so it draws the same on GitHub's runners. pick_image.py in Kalshi-Formula-6
+# uses SIGN_CSS / MARK / SIGNATURE / POUR too, so every card carries the same signature.
+GLASS = ('<svg width="%(s)d" height="%(s)d" viewBox="0 0 24 24" style="flex:none"><path d="M4 3h16l-1.6 16.2a2 2 0 0 1-2 1.8H7.6a2 2 0 0 1-2-1.8z" '
+         'fill="none" stroke="#F2C230" stroke-width="1.8" stroke-linejoin="round"/><path d="M5.3 11.5h13.4l-.75 7.5a1.2 1.2 0 0 1-1.2 1.1H7.25a1.2 1.2 0 0 1-1.2-1.1z" '
+         'fill="#E0962B"/><rect x="8.4" y="7.4" width="4.2" height="4.2" rx=".8" fill="rgba(255,255,255,.55)" transform="rotate(12 10.5 9.5)"/></svg>')
+MARK = '<div class="mark w3">W<span>3</span></div>'
+SIGNATURE = '<span class="sig">%s<span class="sigtxt">WHISK<i>3</i>Y</span></span>' % (GLASS % {'s': 24})
+POUR = '<div class="pour"></div>'
+SIGN_CSS = '''
+.mark.w3{border-color:var(--gold);background:radial-gradient(circle at 35% 30%,#3a2a0c,#0b0905 70%);color:var(--gold);font-size:24px;letter-spacing:-1px;box-shadow:0 0 0 3px rgba(224,150,43,.18)}
+.mark.w3 span{color:var(--green)}
+.sig{display:inline-flex;align-items:center;gap:9px;padding:5px 14px 5px 10px;border:1.5px solid rgba(224,150,43,.7);border-radius:30px;background:rgba(224,150,43,.10);transform:rotate(-2deg)}
+.sigtxt{font-weight:800;letter-spacing:4px;color:#E0962B;font-size:19px}.sigtxt i{color:var(--green);font-style:normal}
+.pour{position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(90deg,rgba(224,150,43,0),#E0962B 18%,#F2C230 50%,#E0962B 82%,rgba(224,150,43,0))}
+'''
 
 # The cast: one avatar per scanner (brand/avatars in WhiskeyGinger/prediction-contest, public).
 AVATAR_BASE = 'https://raw.githubusercontent.com/WhiskeyGinger/prediction-contest/main/brand/avatars/'
@@ -64,18 +83,21 @@ body{font-family:Inter,"Helvetica Neue",Arial,"Liberation Sans","DejaVu Sans",sa
 .line{color:#d8ddd2;font-size:26px;margin-top:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tiles{position:absolute;left:52px;right:52px;bottom:78px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .tile{background:#141a12;border-radius:16px;padding:16px 20px}.tile .k{color:var(--muted);font-size:17px;letter-spacing:2px}.tile .v{font-weight:700;font-size:38px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.foot{position:absolute;left:52px;right:52px;bottom:30px;display:flex;justify-content:space-between;color:var(--muted);font-size:19px;letter-spacing:1px}
+.foot{position:absolute;left:52px;right:52px;bottom:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--muted);font-size:19px;letter-spacing:1px}
+.foot>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 '''
 
 def page(body, tag, pill='', bg=None, height=H, foot_left='', foot_right='Not financial advice'):
-    """A full card: brand header (logo mark, wordmark, `tag`, `pill`), then `body` (already-escaped HTML), then a footer."""
+    """A full card: brand header (Whisk3y's W3 mark, wordmark, `tag`, `pill`), then `body` (already-escaped HTML), then a
+    footer: `foot_left` and `foot_right` joined on the left, Whisk3y's signature stamp on the right."""
     bg = bg or INK
-    css = CSS % dict(green=GREEN, gold=GOLD, ink=INK, muted=MUTED, ember=EMBER, w=W, h=height, bg=bg)
+    css = CSS % dict(green=GREEN, gold=GOLD, ink=INK, muted=MUTED, ember=EMBER, w=W, h=height, bg=bg) + SIGN_CSS
     pill_html = '<div class="pill m">%s</div>' % esc(pill) if pill else ''
+    note = ' · '.join(x for x in (str(foot_left or ''), str(foot_right or '')) if x)
     return ('<!doctype html><html><head><meta charset="utf-8"><style>%s</style></head><body><div class="card">'
-            '<div class="top"><div class="brand"><div class="mark">O&amp;E</div><div class="word">ODDS <span>&amp;</span> ENDS</div>'
-            '<div class="tag m">%s</div></div>%s</div>%s<div class="foot m"><span>%s</span><span>%s</span></div></div></body></html>'
-            % (css, esc(tag), pill_html, body, esc(foot_left), esc(foot_right)))
+            '<div class="top"><div class="brand">%s<div class="word">ODDS <span>&amp;</span> ENDS</div>'
+            '<div class="tag m">%s</div></div>%s</div>%s<div class="foot m"><span>%s</span>%s</div>%s</div></body></html>'
+            % (css, MARK, esc(tag), pill_html, body, esc(note), SIGNATURE, POUR))
 
 def standard(tag, ctx, head, line, tiles, pill='', foot_left='Paper-tracked · Not a guarantee', foot_right='', bg=None):
     """The house-style card: context line, one big headline, one plain-English line, up to three number tiles.
