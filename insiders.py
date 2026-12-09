@@ -17,6 +17,11 @@ from pathlib import Path
 FEED='https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=4&company=&dateb=&owner=include&count=100&output=atom&start=%d'
 ARCHIVE='https://www.sec.gov/Archives/edgar/data/%s/%s/'
 MIN_VALUE=float(os.environ.get('MIN_VALUE','100000') or 100000)
+# A Form 4 with a typo (shares and price swapped, an extra zero) can read as a billion-dollar buy: Dec 2026, a LOOP director
+# "bought $3,226.6M" of a ~$1 stock and topped the weekly recap. Real buys this size come from big 10% owners, not one person.
+MAX_PERSON=250e6; MAX_ANY=1e9
+def implausible(value, ten_pct):
+    return (value or 0)>=MAX_ANY or (not ten_pct and (value or 0)>=MAX_PERSON)
 FEED_PAGES=int(os.environ.get('FEED_PAGES','4') or 4)
 STATE_PATH=Path(os.environ.get('STATE_PATH','.state/insiders.json'))
 CLUSTER_DAYS=30
@@ -289,6 +294,7 @@ def run(hook, now=None, fetch=None, send=deliver, state_path=STATE_PATH, max_fil
             rep['purchases']+=1
             if b['value']<MIN_VALUE: rep['below_min']+=1; continue
             if not is_top(b['owner']): rep['not_top']+=1; continue
+            if implausible(b['value'],b['owner']['ten_pct']): rep['implausible']=rep.get('implausible',0)+1; continue
             url=folder+acc+'-index.htm'
             state['buys'].append({'at':now.isoformat(),'owner':b['owner']['name'],'cik':b['issuer']['cik'],'ticker':b['issuer']['ticker'],'value':b['value'],
                                   'company':b['issuer']['name'],'role':role(b['owner']),'date':b.get('last_date'),'url':url})
@@ -317,7 +323,8 @@ def recap_data(state, now, days=HISTORY_DAYS):
     """Posted buys from the last `days` days, for the weekly recap (published to this repo's `data` branch).
     `insiders` counts distinct insiders who bought the same stock in the 30 days up to that buy."""
     since=(now-dt.timedelta(days=days)).isoformat()
-    rows=[{k:b.get(k) for k in ('at','owner','role','company','ticker','value','date','url')} for b in state['buys'] if b['at']>=since and b.get('company')]
+    rows=[{k:b.get(k) for k in ('at','owner','role','company','ticker','value','date','url')} for b in state['buys'] if b['at']>=since and b.get('company')
+          and not implausible(b.get('value'),b.get('role')=='10% owner')]
     for r in rows:
         start=(dt.datetime.fromisoformat(r['at'])-dt.timedelta(days=CLUSTER_DAYS)).isoformat()
         r['insiders']=len({x['owner'] for x in state['buys'] if r['ticker'] and x.get('ticker')==r['ticker'] and start<=x['at']<=r['at']}) or 1
