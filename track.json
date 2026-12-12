@@ -1,0 +1,3823 @@
+{
+ "alerts": [
+  {
+   "detail": "$2.1M",
+   "entry": {
+    "close": 4.420000076293945,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm|Troim Tor Olav",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": 0.04072,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "BORR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm",
+   "who": "Director, Borr Drilling Ltd"
+  },
+  {
+   "detail": "$147K",
+   "entry": {
+    "close": 143.92999267578125,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2146728/000110465926132657/0001104659-26-132657-index.htm|Kantamneni SriRaj",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": -0.05815,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "BFC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2146728/000110465926132657/0001104659-26-132657-index.htm",
+   "who": "Director, Bank First Corp"
+  },
+  {
+   "detail": "$105K",
+   "entry": {
+    "close": 4.0,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1534787/000001892626000080/0000018926-26-000080-index.htm|Hinshaw John M",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": -0.0575,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "LUMN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534787/000001892626000080/0000018926-26-000080-index.htm",
+   "who": "Director, Lumen Technologies, Inc."
+  },
+  {
+   "detail": "$115K",
+   "entry": {
+    "close": 2.059999942779541,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1987240/000188197526000005/0001881975-26-000005-index.htm|Speth Ralf",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": -0.02913,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "SHMD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1987240/000188197526000005/0001881975-26-000005-index.htm",
+   "who": "Director, SCHMID Group N.V."
+  },
+  {
+   "detail": "$104K",
+   "entry": {
+    "close": 0.7300000190734863,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm|Choo Chee Kong",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": -0.15068,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "GDTC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1970632/000149315226054569/0001493152-26-054569-index.htm",
+   "who": "Director, CytoMed Therapeutics Ltd"
+  },
+  {
+   "detail": "$381K",
+   "entry": {
+    "close": 18.920000076293945,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000034/0000935596-26-000034-index.htm|DONEGAL MUTUAL INSURANCE CO",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": -0.05655,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "DGICA",
+   "url": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000034/0000935596-26-000034-index.htm",
+   "who": "10% owner, DONEGAL GROUP INC"
+  },
+  {
+   "detail": "$1.2M",
+   "entry": {
+    "close": 11.199999809265137,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1965473/000149315226054493/0001493152-26-054493-index.htm|Zhang Lei",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": 0.16071,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "CCG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1965473/000149315226054493/0001493152-26-054493-index.htm",
+   "who": "Chief Executive Officer, Cheche Group Inc."
+  },
+  {
+   "detail": "$150K",
+   "entry": {
+    "close": 6.619999885559082,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000510/0000895345-26-000510-index.htm|Cardinale Gerald J.",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": -0.03172,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "SKYD",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000510/0000895345-26-000510-index.htm",
+   "who": "Director, Skydance Corp"
+  },
+  {
+   "detail": "$542K",
+   "entry": {
+    "close": 1.875,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1503274/000120792826000012/0001207928-26-000012-index.htm|DONNELLY WILLIAM P",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": 0.39733,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "QTRX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1503274/000120792826000012/0001207928-26-000012-index.htm",
+   "who": "Director, Quanterix Corp"
+  },
+  {
+   "detail": "$3.9M",
+   "entry": {
+    "close": 24.239999771118164,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000487/0001510281-26-000487-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": 0.05611,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "DXYZ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000487/0001510281-26-000487-index.htm",
+   "who": "10% owner, Destiny Tech100 Inc."
+  },
+  {
+   "detail": "$2.1M",
+   "entry": {
+    "close": 22.75,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008286/0000919574-26-008286-index.htm|Casdin Partners Master Fund, L.P.",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": -0.07209,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008286/0000919574-26-008286-index.htm",
+   "who": "Director, STANDARD BIOTOOLS INC."
+  },
+  {
+   "detail": "$1.6M",
+   "entry": {
+    "close": 17.15999984741211,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2090370/000119312526480448/0001193125-26-480448-index.htm|Stone Michael Robert",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": 0.06469,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "BETA",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090370/000119312526480448/0001193125-26-480448-index.htm",
+   "who": "Director, BETA Technologies, Inc."
+  },
+  {
+   "detail": "$148K",
+   "entry": {
+    "close": 10.210000038146973,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000484/0001510281-26-000484-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": 0.02547,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "ECF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000484/0001510281-26-000484-index.htm",
+   "who": "10% owner, ELLSWORTH GROWTH & INCOME FUND LTD"
+  },
+  {
+   "detail": "$653K",
+   "entry": {
+    "close": 178.63999938964844,
+    "date": "2026-11-27",
+    "spy": 728.3200073242188
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1408176/000104826826000191/0001048268-26-000191-index.htm|Gendell David B.",
+   "posted": "2026-11-27",
+   "results": {
+    "7": {
+     "date": "2026-12-04",
+     "ret": 0.0833,
+     "spy": -0.00033
+    }
+   },
+   "status": "tracking",
+   "ticker": "IESC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408176/000104826826000191/0001048268-26-000191-index.htm",
+   "who": "Director, IES Holdings, Inc."
+  },
+  {
+   "detail": "$319K",
+   "entry": {
+    "close": 22.329999923706055,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1286613/000128661326000102/0001286613-26-000102-index.htm|BURKE JAMES J JR",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": 0.03717,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "LINC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1286613/000128661326000102/0001286613-26-000102-index.htm",
+   "who": "Director, LINCOLN EDUCATIONAL SERVICES CORP"
+  },
+  {
+   "detail": "$235K",
+   "entry": {
+    "close": 11.800000190734863,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2029118/000202911826000138/0002029118-26-000138-index.htm|GRAY STEVEN D",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": 0.00424,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "INR",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029118/000202911826000138/0002029118-26-000138-index.htm",
+   "who": "Director, INFINITY NATURAL RESOURCES, INC."
+  },
+  {
+   "detail": "$1.1M",
+   "entry": {
+    "close": 22.399999618530273,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1782170/000139225926000009/0001392259-26-000009-index.htm|Gunningham Sebastian J",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": 0.09955,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "RELY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782170/000139225926000009/0001392259-26-000009-index.htm",
+   "who": "Chief Executive Officer, Remitly Global, Inc."
+  },
+  {
+   "detail": "$199K",
+   "entry": {
+    "close": 9.229999542236328,
+    "date": "2026-11-30",
+    "spy": 732.9199829101562
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1747777/000119312526482058/0001193125-26-482058-index.htm|Lamm, Jonathan",
+   "posted": "2026-11-30",
+   "results": {
+    "7": {
+     "date": "2026-12-07",
+     "ret": -0.05092,
+     "spy": -0.01607
+    }
+   },
+   "status": "tracking",
+   "ticker": "OTF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1747777/000119312526482058/0001193125-26-482058-index.htm",
+   "who": "CFO and COO, Blue Owl Technology Finance Corp."
+  },
+  {
+   "detail": "$150K",
+   "entry": {
+    "close": 3.5999999046325684,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm|MAGNESS GARY D",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.23333,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "WKHS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000004/0000941542-26-000004-index.htm",
+   "who": "10% owner, Workhorse Group Inc."
+  },
+  {
+   "detail": "$4.3M",
+   "entry": {
+    "close": 385.8500061035156,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm|BIGLARI, SARDAR",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.05969,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "BH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003269/0000921895-26-003269-index.htm",
+   "who": "Chairman and CEO, Biglari Holdings Inc."
+  },
+  {
+   "detail": "$260K",
+   "entry": {
+    "close": 3.319999933242798,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526482447/0001193125-26-482447-index.htm|Zhao Bin",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.01807,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "API",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526482447/0001193125-26-482447-index.htm",
+   "who": "Chief Executive Officer, Agora, Inc."
+  },
+  {
+   "detail": "$196K",
+   "entry": {
+    "close": 9.600000381469727,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000492/0001510281-26-000492-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.03125,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "GF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000492/0001510281-26-000492-index.htm",
+   "who": "10% owner, NEW GERMANY FUND INC"
+  },
+  {
+   "detail": "$3.23B",
+   "entry": {
+    "close": 0.1899999976158142,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1733547/000173354726000004/0001733547-26-000004-index.htm|GEYGAN JEFFREY RICHART",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.22368,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "LOOP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1733547/000173354726000004/0001733547-26-000004-index.htm",
+   "who": "Director, Loop Industries, Inc."
+  },
+  {
+   "detail": "$202K",
+   "entry": {
+    "close": 51.41999816894531,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1673358/000167335826000171/0001673358-26-000171-index.htm|DIMITRIEF ALEXANDER",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.00564,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "YUMC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673358/000167335826000171/0001673358-26-000171-index.htm",
+   "who": "Director, Yum China Holdings, Inc."
+  },
+  {
+   "detail": "$108K",
+   "entry": {
+    "close": 1.149999976158142,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm|Crespo Jose Luis",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.01739,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "PLUG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm",
+   "who": "CEO & President, PLUG POWER INC"
+  },
+  {
+   "detail": "$994K",
+   "entry": {
+    "close": 11.520000457763672,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm|Cummins Wes",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.02344,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "CHRN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm",
+   "who": "Director, ChronoScale Holdings Corp"
+  },
+  {
+   "detail": "$251K",
+   "entry": {
+    "close": 43.459999084472656,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1913971/000119312526483498/0001193125-26-483498-index.htm|TUCHMAN MARTIN",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.04533,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "BPRN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1913971/000119312526483498/0001193125-26-483498-index.htm",
+   "who": "Director, Princeton Bancorp, Inc."
+  },
+  {
+   "detail": "$201K",
+   "entry": {
+    "close": 33.45000076293945,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1339833/000119312526483738/0001193125-26-483738-index.htm|Wigner Preston Douglas",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.01704,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "UVV",
+   "url": "https://www.sec.gov/Archives/edgar/data/1339833/000119312526483738/0001193125-26-483738-index.htm",
+   "who": "Chairman, President & CEO, UNIVERSAL CORP /VA/"
+  },
+  {
+   "detail": "$992K",
+   "entry": {
+    "close": 10.979999542236328,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826009210/0001683168-26-009210-index.htm|Evans Allan Thomas",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.03734,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "UMAC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956955/000168316826009210/0001683168-26-009210-index.htm",
+   "who": "Chief Executive Officer, Unusual Machines, Inc."
+  },
+  {
+   "detail": "$2.0M",
+   "entry": {
+    "close": 146.1300048828125,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000045/0001666120-26-000045-index.htm|Cannon-Brookes Michael",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.04517,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "TEAM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000045/0001666120-26-000045-index.htm",
+   "who": "CEO, Co-Founder, Atlassian Corp"
+  },
+  {
+   "detail": "$153K",
+   "entry": {
+    "close": 1.149999976158142,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2089104/000109489126000328/0001094891-26-000328-index.htm|Da Shengwei (Sean)",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.06957,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "AMCI",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089104/000109489126000328/0001094891-26-000328-index.htm",
+   "who": "CEO, AMC Robotics Corp"
+  },
+  {
+   "detail": "$391K",
+   "entry": {
+    "close": 3.180000066757202,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2119453/000121390026125461/0001213900-26-125461-index.htm|Sage Antony William Paul",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.25157,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "CRML",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119453/000121390026125461/0001213900-26-125461-index.htm",
+   "who": "Chief Executive Officer, Critical Metals Corp."
+  },
+  {
+   "detail": "$276K",
+   "entry": {
+    "close": 15.289999961853027,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1193054/000162828026076532/0001628280-26-076532-index.htm|MILLER DOUGLAS S",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.155,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "APLD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1193054/000162828026076532/0001628280-26-076532-index.htm",
+   "who": "Director, Applied Digital Corp."
+  },
+  {
+   "detail": "$461K",
+   "entry": {
+    "close": 9.069999694824219,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1332349/000133234926000078/0001332349-26-000078-index.htm|FIORAVANTI MARK",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.06505,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "BKD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1332349/000133234926000078/0001332349-26-000078-index.htm",
+   "who": "Director, Brookdale Senior Living Inc."
+  },
+  {
+   "detail": "$122K",
+   "entry": {
+    "close": 4.550000190734863,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2134155/000162828026076521/0001628280-26-076521-index.htm|Moore Evan Charles",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.14505,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "TMS",
+   "url": "https://www.sec.gov/Archives/edgar/data/2134155/000162828026076521/0001628280-26-076521-index.htm",
+   "who": "Director, Teamshares Inc"
+  },
+  {
+   "detail": "$875K",
+   "entry": {
+    "close": 17.610000610351562,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1994436/000199443626000005/0001994436-26-000005-index.htm|Wede Scott",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.03066,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "NLY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994436/000199443626000005/0001994436-26-000005-index.htm",
+   "who": "Director, ANNALY CAPITAL MANAGEMENT INC"
+  },
+  {
+   "detail": "$1.4M",
+   "entry": {
+    "close": 6.78000020980835,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2127731/000091957426008314/0000919574-26-008314-index.htm|Hansson Alexander",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.07375,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "NAT",
+   "url": "https://www.sec.gov/Archives/edgar/data/2127731/000091957426008314/0000919574-26-008314-index.htm",
+   "who": "Director, NORDIC AMERICAN TANKERS Ltd"
+  },
+  {
+   "detail": "$229K",
+   "entry": {
+    "close": 1.7200000286102295,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1688739/000110465926133376/0001104659-26-133376-index.htm|Stockton Richard J",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.0407,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "BHR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1688739/000110465926133376/0001104659-26-133376-index.htm",
+   "who": "President and CEO, Braemar Hotels & Resorts Inc."
+  },
+  {
+   "detail": "$100K",
+   "entry": {
+    "close": 16.31999969482422,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1984782/000198478226000008/0001984782-26-000008-index.htm|Kauder Joseph",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.05025,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "BANC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1984782/000198478226000008/0001984782-26-000008-index.htm",
+   "who": "CHIEF FINANCIAL OFFICER, BANC OF CALIFORNIA, INC."
+  },
+  {
+   "detail": "$132K",
+   "entry": {
+    "close": 5.840000152587891,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1868941/000110465926133458/0001104659-26-133458-index.htm|BULLS HERMAN E",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": -0.11986,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "FLNC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868941/000110465926133458/0001104659-26-133458-index.htm",
+   "who": "Director, Fluence Energy, Inc."
+  },
+  {
+   "detail": "$100K",
+   "entry": {
+    "close": 35.380001068115234,
+    "date": "2026-12-01",
+    "spy": 739.0499877929688
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm|Smith Simon Mackenzie",
+   "posted": "2026-12-01",
+   "results": {
+    "7": {
+     "date": "2026-12-08",
+     "ret": 0.06077,
+     "spy": -0.01988
+    }
+   },
+   "status": "tracking",
+   "ticker": "TRMD",
+   "url": "https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm",
+   "who": "Director, TORM plc"
+  },
+  {
+   "detail": "$873K",
+   "entry": {
+    "close": 1.2949999570846558,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001130/0001012975-26-001130-index.htm|Docler Holding S.a r.l.",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": 0.05019,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "PLBY",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001130/0001012975-26-001130-index.htm",
+   "who": "Director, Playboy, Inc."
+  },
+  {
+   "detail": "$179K",
+   "entry": {
+    "close": 5.380000114440918,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1937240/000110465926133488/0001104659-26-133488-index.htm|Stabell Jason",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": 0.01115,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "EPSN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937240/000110465926133488/0001104659-26-133488-index.htm",
+   "who": "Chief Executive Officer, Epsilon Energy Ltd."
+  },
+  {
+   "detail": "$174K",
+   "entry": {
+    "close": 25.770000457763672,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000496/0001510281-26-000496-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.052,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "DXYZ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000496/0001510281-26-000496-index.htm",
+   "who": "10% owner, Destiny Tech100 Inc."
+  },
+  {
+   "detail": "$822K",
+   "entry": {
+    "close": 20.59000015258789,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000495/0001510281-26-000495-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.01894,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000495/0001510281-26-000495-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  },
+  {
+   "detail": "$116K",
+   "entry": {
+    "close": 2.25,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2088590/000119312526484492/0001193125-26-484492-index.htm|Kuendig Thomas Martin",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": 0.02667,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "XBIT",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088590/000119312526484492/0001193125-26-484492-index.htm",
+   "who": "Director, XBiotech Inc."
+  },
+  {
+   "detail": "$300K",
+   "entry": {
+    "close": 2.630000114440918,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1841387/000149469526000022/0001494695-26-000022-index.htm|Manning Paul B",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.06844,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "CADL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841387/000149469526000022/0001494695-26-000022-index.htm",
+   "who": "Director, Candel Therapeutics, Inc."
+  },
+  {
+   "detail": "$10.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1765518/000176551826000008/0001765518-26-000008-index.htm|Manulife (International) Ltd",
+   "posted": "2026-12-02",
+   "results": {},
+   "status": "tracking",
+   "ticker": "N.A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765518/000176551826000008/0001765518-26-000008-index.htm",
+   "who": "10% owner, John Hancock GA Mortgage Trust"
+  },
+  {
+   "detail": "$2.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1837478/000183747826000020/0001837478-26-000020-index.htm|Manulife (Singapore) Pte. Ltd.",
+   "posted": "2026-12-02",
+   "results": {},
+   "status": "tracking",
+   "ticker": "N.A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1837478/000183747826000020/0001837478-26-000020-index.htm",
+   "who": "10% owner, John Hancock GA Mortgage Trust"
+  },
+  {
+   "detail": "$2.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1765496/000176549626000023/0001765496-26-000023-index.htm|Manufacturers Life Reinsurance Ltd",
+   "posted": "2026-12-02",
+   "results": {},
+   "status": "tracking",
+   "ticker": "N.A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765496/000176549626000023/0001765496-26-000023-index.htm",
+   "who": "10% owner, John Hancock GA Mortgage Trust"
+  },
+  {
+   "detail": "$1000K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1833683/000183368326000023/0001833683-26-000023-index.htm|Manufacturers Life Insurance Co (Bermuda Branch)",
+   "posted": "2026-12-02",
+   "results": {},
+   "status": "tracking",
+   "ticker": "N.A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833683/000183368326000023/0001833683-26-000023-index.htm",
+   "who": "10% owner, John Hancock GA Mortgage Trust"
+  },
+  {
+   "detail": "$38.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1765496/000176549626000022/0001765496-26-000022-index.htm|Manufacturers Life Reinsurance Ltd",
+   "posted": "2026-12-02",
+   "results": {},
+   "status": "tracking",
+   "ticker": "N.A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765496/000176549626000022/0001765496-26-000022-index.htm",
+   "who": "10% owner, John Hancock GA Senior Loan Trust"
+  },
+  {
+   "detail": "$22.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1833683/000183368326000022/0001833683-26-000022-index.htm|Manufacturers Life Insurance Co (Bermuda Branch)",
+   "posted": "2026-12-02",
+   "results": {},
+   "status": "tracking",
+   "ticker": "N.A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1833683/000183368326000022/0001833683-26-000022-index.htm",
+   "who": "10% owner, John Hancock GA Senior Loan Trust"
+  },
+  {
+   "detail": "$106K",
+   "entry": {
+    "close": 11.770000457763672,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2066643/000206664326000004/0002066643-26-000004-index.htm|Sweeney Patrick Francis",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": 0.05183,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "GPRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2066643/000206664326000004/0002066643-26-000004-index.htm",
+   "who": "Director, Green Plains Inc."
+  },
+  {
+   "detail": "$290K",
+   "entry": {
+    "close": 3.359999895095825,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226054932/0001493152-26-054932-index.htm|LOO SEE YUEN",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": 0.34226,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "BBCI",
+   "url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226054932/0001493152-26-054932-index.htm",
+   "who": "Chief Executive Officer, Bradbury Capital Inc."
+  },
+  {
+   "detail": "$156K",
+   "entry": {
+    "close": 23.889999389648438,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1981173/000162828026076658/0001628280-26-076658-index.htm|GILL JAGROOP",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.04018,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "CWBC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1981173/000162828026076658/0001628280-26-076658-index.htm",
+   "who": "Director, Community West Bancshares"
+  },
+  {
+   "detail": "$250K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1940934/000119312526485002/0001193125-26-485002-index.htm|Icuss Therese",
+   "posted": "2026-12-02",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NONE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940934/000119312526485002/0001193125-26-485002-index.htm",
+   "who": "Vice President, Fidelity Private Credit Fund"
+  },
+  {
+   "detail": "$286K",
+   "entry": {
+    "close": 1.340000033378601,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002303/0001753926-26-002303-index.htm|Williams Gregg",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": 0.08955,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "VANI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002303/0001753926-26-002303-index.htm",
+   "who": "Director, Vivani Medical, Inc."
+  },
+  {
+   "detail": "$1.9M",
+   "entry": {
+    "close": 144.77000427246094,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000046/0001666120-26-000046-index.htm|Cannon-Brookes Michael",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.07723,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "TEAM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000046/0001666120-26-000046-index.htm",
+   "who": "CEO, Co-Founder, Atlassian Corp"
+  },
+  {
+   "detail": "$264K",
+   "entry": {
+    "close": 6.539999961853027,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526485179/0001193125-26-485179-index.htm|PENN ARTHUR H",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.04281,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "PFLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526485179/0001193125-26-485179-index.htm",
+   "who": "Chairman and CEO, PennantPark Floating Rate Capital Ltd."
+  },
+  {
+   "detail": "$413K",
+   "entry": {
+    "close": 2.9800000190734863,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526485184/0001193125-26-485184-index.htm|PENN ARTHUR H",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.02349,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "PNNT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526485184/0001193125-26-485184-index.htm",
+   "who": "Chairman, PENNANTPARK INVESTMENT CORP"
+  },
+  {
+   "detail": "$365K",
+   "entry": {
+    "close": 3.3499999046325684,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000007/0000941542-26-000007-index.htm|MAGNESS GARY D",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.21493,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "WKHS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1425287/000094154226000007/0000941542-26-000007-index.htm",
+   "who": "10% owner, Workhorse Group Inc."
+  },
+  {
+   "detail": "$9.9M",
+   "entry": {
+    "close": 10.0,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2130102/000119312526485500/0001193125-26-485500-index.htm|Clearlake Capital RIC Management, LLC",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": 0.0,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "LAKEX",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130102/000119312526485500/0001193125-26-485500-index.htm",
+   "who": "10% owner, Clearlake Private Markets Fund"
+  },
+  {
+   "detail": "$293K",
+   "entry": {
+    "close": 23.0,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1641489/000119312526485487/0001193125-26-485487-index.htm|BAKER BROS. ADVISORS LP",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.025,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "VTVT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641489/000119312526485487/0001193125-26-485487-index.htm",
+   "who": "Director, vTv Therapeutics Inc."
+  },
+  {
+   "detail": "$485K",
+   "entry": {
+    "close": 204.89999389648438,
+    "date": "2026-12-02",
+    "spy": 738.8599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2039454/000104826826000202/0001048268-26-000202-index.htm|Fouts John Louis",
+   "posted": "2026-12-02",
+   "results": {
+    "7": {
+     "date": "2026-12-09",
+     "ret": -0.0816,
+     "spy": -0.0191
+    }
+   },
+   "status": "tracking",
+   "ticker": "IESC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2039454/000104826826000202/0001048268-26-000202-index.htm",
+   "who": "Director, IES Holdings, Inc."
+  },
+  {
+   "detail": "$150K",
+   "entry": {
+    "close": 23.190000534057617,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1650132/000119312526485647/0001193125-26-485647-index.htm|Lenehan William H",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.03191,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "FCPT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1650132/000119312526485647/0001193125-26-485647-index.htm",
+   "who": "President and CEO, Four Corners Property Trust, Inc."
+  },
+  {
+   "detail": "$629K",
+   "entry": {
+    "close": 20.579999923706055,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000500/0001510281-26-000500-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.0345,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000500/0001510281-26-000500-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  },
+  {
+   "detail": "$9.7M",
+   "entry": {
+    "close": 81.69000244140625,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2162829/000121390026126134/0001213900-26-126134-index.htm|Haggart Dylan G.",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.00073,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "LRN",
+   "url": "https://www.sec.gov/Archives/edgar/data/2162829/000121390026126134/0001213900-26-126134-index.htm",
+   "who": "Director, Stride, Inc."
+  },
+  {
+   "detail": "$4.4M",
+   "entry": {
+    "close": 26.149999618530273,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000498/0001510281-26-000498-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.08222,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "DXYZ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000498/0001510281-26-000498-index.htm",
+   "who": "10% owner, Destiny Tech100 Inc."
+  },
+  {
+   "detail": "$4.0M",
+   "entry": {
+    "close": 5.010000228881836,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm|Mateen Justin",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.05788,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "ABTC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm",
+   "who": "Director, American Bitcoin Corp."
+  },
+  {
+   "detail": "$150K",
+   "entry": {
+    "close": 2.4000000953674316,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526485861/0001193125-26-485861-index.htm|Yang Donghao",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": 0.03542,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "YSG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526485861/0001193125-26-485861-index.htm",
+   "who": "Chief Financial Officer, Yatsen Holding Ltd"
+  },
+  {
+   "detail": "$1.3M",
+   "entry": {
+    "close": 19.899999618530273,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008336/0000919574-26-008336-index.htm|Casdin Partners Master Fund, L.P.",
+   "posted": "2026-12-03",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008336/0000919574-26-008336-index.htm",
+   "who": "Director, STANDARD BIOTOOLS INC."
+  },
+  {
+   "detail": "$117K",
+   "entry": {
+    "close": 12.0600004196167,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1810207/000162828026076934/0001628280-26-076934-index.htm|GRASSI CARL J.",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": 0.01741,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "GPRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1810207/000162828026076934/0001628280-26-076934-index.htm",
+   "who": "Director, Green Plains Inc."
+  },
+  {
+   "detail": "$1.1M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2125773/000212577326000021/0002125773-26-000021-index.htm|Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.",
+   "posted": "2026-12-03",
+   "results": {},
+   "status": "tracking",
+   "ticker": "N.A",
+   "url": "https://www.sec.gov/Archives/edgar/data/2125773/000212577326000021/0002125773-26-000021-index.htm",
+   "who": "10% owner, Calamos Aksia Hedged Strategies Fund"
+  },
+  {
+   "detail": "$268K",
+   "entry": {
+    "close": 52.66999816894531,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000171/0001653242-26-000171-index.htm|Lynch Mark T",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.01101,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "NTB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000171/0001653242-26-000171-index.htm",
+   "who": "Director, Bank of N.T. Butterfield & Son Ltd"
+  },
+  {
+   "detail": "$20.2M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/942985/000119312526486834/0001193125-26-486834-index.htm|NATUZZI PASQUALE",
+   "posted": "2026-12-03",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NTZ",
+   "url": "https://www.sec.gov/Archives/edgar/data/942985/000119312526486834/0001193125-26-486834-index.htm",
+   "who": "Director, NATUZZI S P A"
+  },
+  {
+   "detail": "$1.7M",
+   "entry": {
+    "close": 85.69000244140625,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2007101/000119312526486989/0001193125-26-486989-index.htm|Kuan Arthur",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.0636,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "CGON",
+   "url": "https://www.sec.gov/Archives/edgar/data/2007101/000119312526486989/0001193125-26-486989-index.htm",
+   "who": "Chief Executive Officer, CG Oncology, Inc."
+  },
+  {
+   "detail": "$1.1M",
+   "entry": {
+    "close": 35.06999969482422,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1790953/000121390026126457/0001213900-26-126457-index.htm|Yu Alan",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": 0.04505,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "KRT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790953/000121390026126457/0001213900-26-126457-index.htm",
+   "who": "Chief Executive Officer, Karat Packaging Inc."
+  },
+  {
+   "detail": "$4.1M",
+   "entry": {
+    "close": 11.8100004196167,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000127/0001999001-26-000127-index.htm|JAFFER REHAN",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.12108,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "FUN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000127/0001999001-26-000127-index.htm",
+   "who": "Director, Six Flags Entertainment Corporation/NEW"
+  },
+  {
+   "detail": "$289K",
+   "entry": {
+    "close": 25.540000915527344,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1504970/000150497026000006/0001504970-26-000006-index.htm|Ramakrishna Sudhakar",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.01644,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "FIVN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504970/000150497026000006/0001504970-26-000006-index.htm",
+   "who": "Director, Five9, Inc."
+  },
+  {
+   "detail": "$2.9M",
+   "entry": {
+    "close": 26.149999618530273,
+    "date": "2026-12-03",
+    "spy": 739.1799926757812
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000505/0001510281-26-000505-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-03",
+   "results": {
+    "7": {
+     "date": "2026-12-10",
+     "ret": -0.08222,
+     "spy": -0.04827
+    }
+   },
+   "status": "tracking",
+   "ticker": "DXYZ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000505/0001510281-26-000505-index.htm",
+   "who": "10% owner, Destiny Tech100 Inc."
+  },
+  {
+   "detail": "$2.0M",
+   "entry": {
+    "close": 0.8270000219345093,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1892704/000121390026126592/0001213900-26-126592-index.htm|BASOLIS ELBERT G JR",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": 0.13676,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "FBDT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000121390026126592/0001213900-26-126592-index.htm",
+   "who": "Director, First Breach, Inc."
+  },
+  {
+   "detail": "$400K",
+   "entry": {
+    "close": 3.3499999046325684,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526487387/0001193125-26-487387-index.htm|Zhao Bin",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": 0.07164,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "API",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526487387/0001193125-26-487387-index.htm",
+   "who": "Chief Executive Officer, Agora, Inc."
+  },
+  {
+   "detail": "$4.7M",
+   "entry": {
+    "close": 13.180000305175781,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026126614/0001213900-26-126614-index.htm|Batista Wesley Mendonca",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.05159,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "JBS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026126614/0001213900-26-126614-index.htm",
+   "who": "Director, JBS N.V."
+  },
+  {
+   "detail": "$4.7M",
+   "entry": {
+    "close": 13.180000305175781,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026126612/0001213900-26-126612-index.htm|Batista Joesley Mendonca",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.05159,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "JBS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1791942/000121390026126612/0001213900-26-126612-index.htm",
+   "who": "Director, JBS N.V."
+  },
+  {
+   "detail": "$104K",
+   "entry": {
+    "close": 20.889999389648438,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1979330/000110465926134740/0001104659-26-134740-index.htm|CAMPANELLI JOSEPH P",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.03447,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "NBBK",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979330/000110465926134740/0001104659-26-134740-index.htm",
+   "who": "President & CEO, NB Bancorp, Inc."
+  },
+  {
+   "detail": "$833K",
+   "entry": {
+    "close": 84.75,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1190297/000119312526488362/0001193125-26-488362-index.htm|DANIEL WILLIAM K",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": 0.02277,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "HSIC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1190297/000119312526488362/0001193125-26-488362-index.htm",
+   "who": "Director, HENRY SCHEIN INC"
+  },
+  {
+   "detail": "$100K",
+   "entry": {
+    "close": 9.90999984741211,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2023079/000170803526000118/0001708035-26-000118-index.htm|Althoff Donald L.",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.06256,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "ECVT",
+   "url": "https://www.sec.gov/Archives/edgar/data/2023079/000170803526000118/0001708035-26-000118-index.htm",
+   "who": "Director, Ecovyst Inc."
+  },
+  {
+   "detail": "$196K",
+   "entry": {
+    "close": 6.550000190734863,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526488338/0001193125-26-488338-index.htm|PENN ARTHUR H",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.04733,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "PFLT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526488338/0001193125-26-488338-index.htm",
+   "who": "Chairman and CEO, PennantPark Floating Rate Capital Ltd."
+  },
+  {
+   "detail": "$208K",
+   "entry": {
+    "close": 2.9000000953674316,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526488340/0001193125-26-488340-index.htm|PENN ARTHUR H",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.03448,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "PNNT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526488340/0001193125-26-488340-index.htm",
+   "who": "Chairman, PENNANTPARK INVESTMENT CORP"
+  },
+  {
+   "detail": "$1.6M",
+   "entry": {
+    "close": 1.2300000190734863,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001142/0001012975-26-001142-index.htm|Docler Holding S.a r.l.",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.37398,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "PLBY",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001142/0001012975-26-001142-index.htm",
+   "who": "Director, Playboy, Inc."
+  },
+  {
+   "detail": "$1.8M",
+   "entry": {
+    "close": 12.100000381469727,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm|JAFFER REHAN",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.15455,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "FUN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm",
+   "who": "Director, Six Flags Entertainment Corporation/NEW"
+  },
+  {
+   "detail": "$1.3M",
+   "entry": {
+    "close": 32.40999984741211,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077486/0001628280-26-077486-index.htm|Fitzgerald Charles",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": 0.08269,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "XRN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077486/0001628280-26-077486-index.htm",
+   "who": "Director, Chiron Real Estate Inc."
+  },
+  {
+   "detail": "$4.1M",
+   "entry": {
+    "close": 23.489999771118164,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2117555/000110465926134824/0001104659-26-134824-index.htm|ARES MANAGEMENT LLC",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.04598,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "CTEV",
+   "url": "https://www.sec.gov/Archives/edgar/data/2117555/000110465926134824/0001104659-26-134824-index.htm",
+   "who": "10% owner, Claritev Corp"
+  },
+  {
+   "detail": "$4.1M",
+   "entry": {
+    "close": 23.489999771118164,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1793548/000110465926134821/0001104659-26-134821-index.htm|ARES MANAGEMENT LLC",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.04598,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "CTEV",
+   "url": "https://www.sec.gov/Archives/edgar/data/1793548/000110465926134821/0001104659-26-134821-index.htm",
+   "who": "10% owner, Claritev Corp"
+  },
+  {
+   "detail": "$250K",
+   "entry": {
+    "close": 1.2599999904632568,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002340/0001753926-26-002340-index.htm|Williams Gregg",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": 0.15079,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "VANI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002340/0001753926-26-002340-index.htm",
+   "who": "Director, Vivani Medical, Inc."
+  },
+  {
+   "detail": "$46.2M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1567892/000149315226055418/0001493152-26-055418-index.htm|GOLDENTREE ASSET MANAGEMENT LP",
+   "posted": "2026-12-04",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NONE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567892/000149315226055418/0001493152-26-055418-index.htm",
+   "who": "10% owner, Keenova Therapeutics plc"
+  },
+  {
+   "detail": "$2.8M",
+   "entry": {
+    "close": 1.065000057220459,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1513214/000110465926134888/0001104659-26-134888-index.htm|Mo Tianquan",
+   "posted": "2026-12-04",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SFUNY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513214/000110465926134888/0001104659-26-134888-index.htm",
+   "who": "Director, Fang Holdings Ltd"
+  },
+  {
+   "detail": "$31.4M",
+   "entry": {
+    "close": 9.529999732971191,
+    "date": "2026-12-04",
+    "spy": 728.0800170898438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000021/0002022936-26-000021-index.htm|Mindlin Marcos Marcelo",
+   "posted": "2026-12-04",
+   "results": {
+    "7": {
+     "date": "2026-12-11",
+     "ret": -0.02308,
+     "spy": -0.0313
+    }
+   },
+   "status": "tracking",
+   "ticker": "LOMA",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000021/0002022936-26-000021-index.htm",
+   "who": "Director, Loma Negra Compania Industrial Argentina Sociedad Anonima"
+  },
+  {
+   "detail": "$3.5M",
+   "entry": {
+    "close": 24.610000610351562,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000511/0001510281-26-000511-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-05",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DXYZ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000511/0001510281-26-000511-index.htm",
+   "who": "10% owner, Destiny Tech100 Inc."
+  },
+  {
+   "detail": "$419K",
+   "entry": {
+    "close": 20.290000915527344,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000508/0001510281-26-000508-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-05",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000508/0001510281-26-000508-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  },
+  {
+   "detail": "$107K",
+   "entry": {
+    "close": 1.9199999570846558,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1979414/000121390026126988/0001213900-26-126988-index.htm|Heshmatpour Amir F",
+   "posted": "2026-12-05",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NTHI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979414/000121390026126988/0001213900-26-126988-index.htm",
+   "who": "CEO, President, NEONC TECHNOLOGIES HOLDINGS, INC."
+  },
+  {
+   "detail": "$389K",
+   "entry": {
+    "close": 0.763700008392334,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2090185/000149315226055505/0001493152-26-055505-index.htm|Jiang David T",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NTRP",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090185/000149315226055505/0001493152-26-055505-index.htm",
+   "who": "Director, NextTrip, Inc."
+  },
+  {
+   "detail": "$2.8M",
+   "entry": {
+    "close": 15.319999694824219,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000005/0002150506-26-000005-index.htm|Yetimoglu John",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BHVN",
+   "url": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000005/0002150506-26-000005-index.htm",
+   "who": "Director, Biohaven Ltd."
+  },
+  {
+   "detail": "$247K",
+   "entry": {
+    "close": 4.230000019073486,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055501/0001493152-26-055501-index.htm|LOO SEE YUEN",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BBCI",
+   "url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055501/0001493152-26-055501-index.htm",
+   "who": "Chief Executive Officer, Bradbury Capital Inc."
+  },
+  {
+   "detail": "$142K",
+   "entry": {
+    "close": 2.3399999141693115,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526488844/0001193125-26-488844-index.htm|Yang Donghao",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "YSG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526488844/0001193125-26-488844-index.htm",
+   "who": "Chief Financial Officer, Yatsen Holding Ltd"
+  },
+  {
+   "detail": "$100K",
+   "entry": {
+    "close": 2.7799999713897705,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1855612/000119955226000004/0001199552-26-000004-index.htm|TISHMAN STEVEN",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "GRAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1855612/000119955226000004/0001199552-26-000004-index.htm",
+   "who": "Director, Grab Holdings Ltd"
+  },
+  {
+   "detail": "$335K",
+   "entry": {
+    "close": 17.729999542236328,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000035/0000935596-26-000035-index.htm|DONEGAL MUTUAL INSURANCE CO",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DGICA",
+   "url": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000035/0000935596-26-000035-index.htm",
+   "who": "10% owner, DONEGAL GROUP INC"
+  },
+  {
+   "detail": "$195K",
+   "entry": {
+    "close": 3.9600000381469727,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2134354/000162828026077551/0001628280-26-077551-index.htm|Brown Michael Ashby Sutherland",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TMS",
+   "url": "https://www.sec.gov/Archives/edgar/data/2134354/000162828026077551/0001628280-26-077551-index.htm",
+   "who": "Chief Executive Officer, Teamshares Inc"
+  },
+  {
+   "detail": "$360K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1749894/000174989426000009/0001749894-26-000009-index.htm|Sidhu Samvir S.",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CUBI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1749894/000174989426000009/0001749894-26-000009-index.htm",
+   "who": "CEO, Customers Bancorp, Inc."
+  },
+  {
+   "detail": "$841K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm|Roeder Clinton William",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TISI",
+   "url": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm",
+   "who": "Chief Financial Officer, TEAM INC"
+  },
+  {
+   "detail": "$401K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1425324/000142532426000005/0001425324-26-000005-index.htm|Stewart Michael J",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "FRME",
+   "url": "https://www.sec.gov/Archives/edgar/data/1425324/000142532426000005/0001425324-26-000005-index.htm",
+   "who": "President, FIRST MERCHANTS CORP"
+  },
+  {
+   "detail": "$403K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1543160/000149315226055611/0001493152-26-055611-index.htm|Benefit Street Partners LLC",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ASPS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543160/000149315226055611/0001493152-26-055611-index.htm",
+   "who": "10% owner, ALTISOURCE PORTFOLIO SOLUTIONS S.A."
+  },
+  {
+   "detail": "$136K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1067621/000139834426021498/0001398344-26-021498-index.htm|GOLDSTEIN PHILLIP",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SPE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067621/000139834426021498/0001398344-26-021498-index.htm",
+   "who": "Chairman and Secretary, SPECIAL OPPORTUNITIES FUND, INC."
+  },
+  {
+   "detail": "$1.9M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021490/0001398344-26-021490-index.htm|KAMFAR RAMIN",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BPRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021490/0001398344-26-021490-index.htm",
+   "who": "Director, Bluerock Private Real Estate Fund"
+  },
+  {
+   "detail": "$2.4M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1498547/000149854726000095/0001498547-26-000095-index.htm|RESSLER RICHARD S",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NONE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1498547/000149854726000095/0001498547-26-000095-index.htm",
+   "who": "CEO & President, CIM GROUP, INC."
+  },
+  {
+   "detail": "$1.7M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1559432/000118268426000027/0001182684-26-000027-index.htm|SIMPSON BOB R",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TXO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559432/000118268426000027/0001182684-26-000027-index.htm",
+   "who": "Director, TXO Partners, L.P."
+  },
+  {
+   "detail": "$477K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1612042/000161071726000485/0001610717-26-000485-index.htm|BIENAIME JEAN JACQUES",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ASND",
+   "url": "https://www.sec.gov/Archives/edgar/data/1612042/000161071726000485/0001610717-26-000485-index.htm",
+   "who": "Director, Ascendis Pharma A/S"
+  },
+  {
+   "detail": "$1.9M",
+   "entry": {
+    "close": 133.3699951171875,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000049/0001666120-26-000049-index.htm|Cannon-Brookes Michael",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TEAM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000049/0001666120-26-000049-index.htm",
+   "who": "CEO, Co-Founder, Atlassian Corp"
+  },
+  {
+   "detail": "$253K",
+   "entry": {
+    "close": 20.290000915527344,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000515/0001510281-26-000515-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000515/0001510281-26-000515-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  },
+  {
+   "detail": "$989K",
+   "entry": {
+    "close": 24.610000610351562,
+    "date": "2026-12-07",
+    "spy": 721.1400146484375
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000513/0001510281-26-000513-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DXYZ",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843974/000151028126000513/0001510281-26-000513-index.htm",
+   "who": "10% owner, Destiny Tech100 Inc."
+  },
+  {
+   "detail": "$2.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1794034/000179403426000009/0001794034-26-000009-index.htm|Juniper Investment Company, LLC",
+   "posted": "2026-12-07",
+   "results": {},
+   "status": "tracking",
+   "ticker": "OFIX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1794034/000179403426000009/0001794034-26-000009-index.htm",
+   "who": "10% owner, Orthofix Medical Inc."
+  },
+  {
+   "detail": "$374K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1899287/000104543426000011/0001045434-26-000011-index.htm|DIXON DONALD R",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "AMPX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1899287/000104543426000011/0001045434-26-000011-index.htm",
+   "who": "Director, Amprius Technologies, Inc."
+  },
+  {
+   "detail": "$259K",
+   "entry": {
+    "close": 3.259999990463257,
+    "date": "2026-12-08",
+    "spy": 724.3599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526489991/0001193125-26-489991-index.htm|Zhao Bin",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "API",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526489991/0001193125-26-489991-index.htm",
+   "who": "Chief Executive Officer, Agora, Inc."
+  },
+  {
+   "detail": "$2.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1912562/000138061526000022/0001380615-26-000022-index.htm|Novogratz Michael",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "GLXY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912562/000138061526000022/0001380615-26-000022-index.htm",
+   "who": "Chief Executive Officer, Galaxy Digital Inc."
+  },
+  {
+   "detail": "$683K",
+   "entry": {
+    "close": 408.8800048828125,
+    "date": "2026-12-08",
+    "spy": 724.3599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003323/0000921895-26-003323-index.htm|BIGLARI, SARDAR",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003323/0000921895-26-003323-index.htm",
+   "who": "Chairman and CEO, Biglari Holdings Inc."
+  },
+  {
+   "detail": "$208K",
+   "entry": {
+    "close": 10.40999984741211,
+    "date": "2026-12-08",
+    "spy": 724.3599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000516/0001510281-26-000516-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ECF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000516/0001510281-26-000516-index.htm",
+   "who": "10% owner, ELLSWORTH GROWTH & INCOME FUND LTD"
+  },
+  {
+   "detail": "$2.1M",
+   "entry": {
+    "close": 4.940000057220459,
+    "date": "2026-12-08",
+    "spy": 724.3599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526490050/0001193125-26-490050-index.htm|Mateen Justin",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ABTC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526490050/0001193125-26-490050-index.htm",
+   "who": "Director, American Bitcoin Corp."
+  },
+  {
+   "detail": "$198K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1857888/000162828026077780/0001628280-26-077780-index.htm|Perry-Smith Robert Truxtun",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "FSBC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857888/000162828026077780/0001628280-26-077780-index.htm",
+   "who": "Director, FIVE STAR BANCORP"
+  },
+  {
+   "detail": "$1.6M",
+   "entry": {
+    "close": 21.68000030517578,
+    "date": "2026-12-08",
+    "spy": 724.3599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008383/0000919574-26-008383-index.htm|Casdin Partners Master Fund, L.P.",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008383/0000919574-26-008383-index.htm",
+   "who": "Director, STANDARD BIOTOOLS INC."
+  },
+  {
+   "detail": "$4.5M",
+   "entry": {
+    "close": 14.3100004196167,
+    "date": "2026-12-08",
+    "spy": 724.3599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000007/0002150506-26-000007-index.htm|Yetimoglu John",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BHVN",
+   "url": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000007/0002150506-26-000007-index.htm",
+   "who": "Director, Biohaven Ltd."
+  },
+  {
+   "detail": "$133K",
+   "entry": {
+    "close": 1.4600000381469727,
+    "date": "2026-12-08",
+    "spy": 724.3599853515625
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002351/0001753926-26-002351-index.htm|Williams Gregg",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "VANI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002351/0001753926-26-002351-index.htm",
+   "who": "Director, Vivani Medical, Inc."
+  },
+  {
+   "detail": "$394K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1783201/000178320126000008/0001783201-26-000008-index.htm|Abson Jeremy",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ESE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783201/000178320126000008/0001783201-26-000008-index.htm",
+   "who": "Director, ESCO TECHNOLOGIES INC"
+  },
+  {
+   "detail": "$135K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm|Siokas Grigorios",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "COSM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007460/0001477932-26-007460-index.htm",
+   "who": "Chief Executive Officer, Cosmos Health Inc."
+  },
+  {
+   "detail": "$3.5M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000060/0002117905-26-000060-index.htm|Sousa Mauad Bruno",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "AUGO",
+   "url": "https://www.sec.gov/Archives/edgar/data/2117905/000211790526000060/0002117905-26-000060-index.htm",
+   "who": "Director, Aura Minerals Inc."
+  },
+  {
+   "detail": "$217K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1568224/000161996426000039/0001619964-26-000039-index.htm|Boswell Stephen T.",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CNOB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568224/000161996426000039/0001619964-26-000039-index.htm",
+   "who": "Director, ConnectOne Bancorp, Inc."
+  },
+  {
+   "detail": "$500K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1562449/000035464726000126/0000354647-26-000126-index.htm|Borba George A Jr",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CVBF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1562449/000035464726000126/0000354647-26-000126-index.htm",
+   "who": "Director, CVB FINANCIAL CORP"
+  },
+  {
+   "detail": "$500K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226055844/0001493152-26-055844-index.htm|Patel Sandip I",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ATCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226055844/0001493152-26-055844-index.htm",
+   "who": "CFO and General Counsel, AtlasClear Holdings, Inc."
+  },
+  {
+   "detail": "$515K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/906131/000090613126000006/0000906131-26-000006-index.htm|CONNOR ROBERT C",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DDS",
+   "url": "https://www.sec.gov/Archives/edgar/data/906131/000090613126000006/0000906131-26-000006-index.htm",
+   "who": "Director, DILLARD'S, INC."
+  },
+  {
+   "detail": "$4.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1912562/000138061526000025/0001380615-26-000025-index.htm|Novogratz Michael",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "GLXY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912562/000138061526000025/0001380615-26-000025-index.htm",
+   "who": "Chief Executive Officer, Galaxy Digital Inc."
+  },
+  {
+   "detail": "$10.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1830177/000110465926135620/0001104659-26-135620-index.htm|Fairmount Funds Management LLC",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CBIO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830177/000110465926135620/0001104659-26-135620-index.htm",
+   "who": "Director, CRESCENT BIOPHARMA, INC."
+  },
+  {
+   "detail": "$822K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1699136/000162828026077956/0001628280-26-077956-index.htm|Rosenthal Gary L",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "WHD",
+   "url": "https://www.sec.gov/Archives/edgar/data/1699136/000162828026077956/0001628280-26-077956-index.htm",
+   "who": "Director, Cactus, Inc."
+  },
+  {
+   "detail": "$4.9M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1729638/000172963826000007/0001729638-26-000007-index.htm|Mohn Frederik Wilhelm",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "RIG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1729638/000172963826000007/0001729638-26-000007-index.htm",
+   "who": "Director, Transocean Ltd."
+  },
+  {
+   "detail": "$325K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1132317/000110465926135655/0001104659-26-135655-index.htm|SATTERFIELD THOMAS A JR",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ARKR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1132317/000110465926135655/0001104659-26-135655-index.htm",
+   "who": "10% owner, ARK RESTAURANTS CORP"
+  },
+  {
+   "detail": "$1.2M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1839530/000090266426004782/0000902664-26-004782-index.htm|Gates Capital Management, Inc.",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "XBP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839530/000090266426004782/0000902664-26-004782-index.htm",
+   "who": "10% owner, XBP Global Holdings, Inc."
+  },
+  {
+   "detail": "$1.2M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1630228/000090266426004782/0000902664-26-004782-index.htm|Gates Capital Management, Inc.",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "XBP",
+   "url": "https://www.sec.gov/Archives/edgar/data/1630228/000090266426004782/0000902664-26-004782-index.htm",
+   "who": "10% owner, XBP Global Holdings, Inc."
+  },
+  {
+   "detail": "$462K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1549966/000101359426001252/0001013594-26-001252-index.htm|Equinox Partners Investment Management LLC",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SAMG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1549966/000101359426001252/0001013594-26-001252-index.htm",
+   "who": "10% owner, Silvercrest Asset Management Group Inc."
+  },
+  {
+   "detail": "$10.1M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1567892/000119312526491201/0001193125-26-491201-index.htm|Silver Point Capital, L.P.",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NONE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1567892/000119312526491201/0001193125-26-491201-index.htm",
+   "who": "10% owner, Keenova Therapeutics plc"
+  },
+  {
+   "detail": "$128K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1595855/000149315226055912/0001493152-26-055912-index.htm|Opaleye Management Inc.",
+   "posted": "2026-12-08",
+   "results": {},
+   "status": "tracking",
+   "ticker": "GRCE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1595855/000149315226055912/0001493152-26-055912-index.htm",
+   "who": "10% owner, Grace Therapeutics, Inc."
+  },
+  {
+   "detail": "$197K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1857888/000162828026078012/0001628280-26-078012-index.htm|Perry-Smith Robert Truxtun",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "FSBC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857888/000162828026078012/0001628280-26-078012-index.htm",
+   "who": "Director, FIVE STAR BANCORP"
+  },
+  {
+   "detail": "$246K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000079/0001183010-26-000079-index.htm|Hoffmann David Henry",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LEE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000079/0001183010-26-000079-index.htm",
+   "who": "Director, LEE ENTERPRISES, Inc"
+  },
+  {
+   "detail": "$119K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1437958/000101996626000012/0001019966-26-000012-index.htm|HOVDE STEVEN D",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CCB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437958/000101996626000012/0001019966-26-000012-index.htm",
+   "who": "Director, COASTAL FINANCIAL CORP"
+  },
+  {
+   "detail": "$146K",
+   "entry": {
+    "close": 20.200000762939453,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000520/0001510281-26-000520-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000520/0001510281-26-000520-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  },
+  {
+   "detail": "$105K",
+   "entry": {
+    "close": 52.880001068115234,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000186/0001653242-26-000186-index.htm|Lynch Mark T",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NTB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000186/0001653242-26-000186-index.htm",
+   "who": "Director, Bank of N.T. Butterfield & Son Ltd"
+  },
+  {
+   "detail": "$199K",
+   "entry": {
+    "close": 10.369999885559082,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000519/0001510281-26-000519-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ECF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000519/0001510281-26-000519-index.htm",
+   "who": "10% owner, ELLSWORTH GROWTH & INCOME FUND LTD"
+  },
+  {
+   "detail": "$11.0M",
+   "entry": {
+    "close": 14.720000267028809,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000009/0002150506-26-000009-index.htm|Yetimoglu John",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BHVN",
+   "url": "https://www.sec.gov/Archives/edgar/data/2150506/000215050626000009/0002150506-26-000009-index.htm",
+   "who": "Director, Biohaven Ltd."
+  },
+  {
+   "detail": "$150K",
+   "entry": {
+    "close": 2.5299999713897705,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526491524/0001193125-26-491524-index.htm|Yang Donghao",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "YSG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526491524/0001193125-26-491524-index.htm",
+   "who": "Chief Financial Officer, Yatsen Holding Ltd"
+  },
+  {
+   "detail": "$150K",
+   "entry": {
+    "close": 4.510000228881836,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055922/0001493152-26-055922-index.htm|LOO SEE YUEN",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BBCI",
+   "url": "https://www.sec.gov/Archives/edgar/data/2159016/000149315226055922/0001493152-26-055922-index.htm",
+   "who": "Chief Executive Officer, Bradbury Capital Inc."
+  },
+  {
+   "detail": "$500K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1236030/000123603026000010/0001236030-26-000010-index.htm|KERSTEN GEERT R",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CVM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1236030/000123603026000010/0001236030-26-000010-index.htm",
+   "who": "Chief Executive Officer, CEL SCI CORP"
+  },
+  {
+   "detail": "$201K",
+   "entry": {
+    "close": 4.659999847412109,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1831269/000183126926000005/0001831269-26-000005-index.htm|Johnson Kathleen E",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LUMN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831269/000183126926000005/0001831269-26-000005-index.htm",
+   "who": "Chief Executive Officer, Lumen Technologies, Inc."
+  },
+  {
+   "detail": "$356K",
+   "entry": {
+    "close": 17.719999313354492,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000036/0000935596-26-000036-index.htm|DONEGAL MUTUAL INSURANCE CO",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DGICA",
+   "url": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000036/0000935596-26-000036-index.htm",
+   "who": "10% owner, DONEGAL GROUP INC"
+  },
+  {
+   "detail": "$243K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1639218/000123511026000068/0001235110-26-000068-index.htm|Hurt J. Christopher",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BBW",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639218/000123511026000068/0001235110-26-000068-index.htm",
+   "who": "Chief Executive Officer, BUILD-A-BEAR WORKSHOP INC"
+  },
+  {
+   "detail": "$778K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2061858/000206185826000009/0002061858-26-000009-index.htm|Wang Anquan",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BULL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061858/000206185826000009/0002061858-26-000009-index.htm",
+   "who": "Chief Executive Officer, Webull Corp"
+  },
+  {
+   "detail": "$124K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm|Siokas Grigorios",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "COSM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660125/000147793226007474/0001477932-26-007474-index.htm",
+   "who": "Chief Executive Officer, Cosmos Health Inc."
+  },
+  {
+   "detail": "$278K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1189422/000118942226000037/0001189422-26-000037-index.htm|WELCH M SCOTT",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LKFN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1189422/000118942226000037/0001189422-26-000037-index.htm",
+   "who": "Director, LAKELAND FINANCIAL CORP"
+  },
+  {
+   "detail": "$136K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1111318/000111131826000014/0001111318-26-000014-index.htm|OCONNELL MAUREEN",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TEX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111318/000111131826000014/0001111318-26-000014-index.htm",
+   "who": "Director, TEREX CORP"
+  },
+  {
+   "detail": "$35.9M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1948709/000095010326019036/0000950103-26-019036-index.htm|APMH Invest A/S",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1948709/000095010326019036/0000950103-26-019036-index.htm",
+   "who": "10% owner, Noble Corp plc"
+  },
+  {
+   "detail": "$404K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1256239/000076679226000016/0000766792-26-000016-index.htm|AFRICK ANDREW",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CVV",
+   "url": "https://www.sec.gov/Archives/edgar/data/1256239/000076679226000016/0000766792-26-000016-index.htm",
+   "who": "Director, CVD EQUIPMENT CORP"
+  },
+  {
+   "detail": "$1000K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1378404/000137840426000005/0001378404-26-000005-index.htm|Panzer Kenneth M",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DEI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378404/000137840426000005/0001378404-26-000005-index.htm",
+   "who": "President and COO, Douglas Emmett Inc"
+  },
+  {
+   "detail": "$1000K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1378405/000137840526000007/0001378405-26-000007-index.htm|Kaplan Jordan L",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DEI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378405/000137840526000007/0001378405-26-000007-index.htm",
+   "who": "Chairman and CEO, Douglas Emmett Inc"
+  },
+  {
+   "detail": "$318K",
+   "entry": {
+    "close": 2.9100000858306885,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526492035/0001193125-26-492035-index.htm|PENN ARTHUR H",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "PNNT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526492035/0001193125-26-492035-index.htm",
+   "who": "Chairman, PENNANTPARK INVESTMENT CORP"
+  },
+  {
+   "detail": "$1.9M",
+   "entry": {
+    "close": 133.58999633789062,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000051/0001666120-26-000051-index.htm|Cannon-Brookes Michael",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TEAM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000051/0001666120-26-000051-index.htm",
+   "who": "CEO, Co-Founder, Atlassian Corp"
+  },
+  {
+   "detail": "$468K",
+   "entry": {
+    "close": 188.17999267578125,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2039454/000203945426000007/0002039454-26-000007-index.htm|Fouts John Louis",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "IESC",
+   "url": "https://www.sec.gov/Archives/edgar/data/2039454/000203945426000007/0002039454-26-000007-index.htm",
+   "who": "Director, IES Holdings, Inc."
+  },
+  {
+   "detail": "$110K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1384195/000162828026078230/0001628280-26-078230-index.htm|Petrelli Anthony Benedict",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "REI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1384195/000162828026078230/0001628280-26-078230-index.htm",
+   "who": "Director, RING ENERGY, INC."
+  },
+  {
+   "detail": "$2.8M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/0001722482-26-000004-index.htm|MEHRA SANJEEV K",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "AVTR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/0001722482-26-000004-index.htm",
+   "who": "Director, Avantor, Inc."
+  },
+  {
+   "detail": "$142K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000003/0001722482-26-000003-index.htm|LUCIER GREGORY T",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "AVTR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000003/0001722482-26-000003-index.htm",
+   "who": "Director, Avantor, Inc."
+  },
+  {
+   "detail": "$226K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1385266/000138526626000010/0001385266-26-000010-index.htm|MORRIS W HOWARD",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "VRTS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1385266/000138526626000010/0001385266-26-000010-index.htm",
+   "who": "Director, VIRTUS INVESTMENT PARTNERS, INC."
+  },
+  {
+   "detail": "$552K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000022/0002022936-26-000022-index.htm|Mindlin Marcos Marcelo",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "PAM",
+   "url": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000022/0002022936-26-000022-index.htm",
+   "who": "Director, Pampa Energy Inc."
+  },
+  {
+   "detail": "$167K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1932498/000158176026000209/0001581760-26-000209-index.htm|Hulls Chris",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LIF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1932498/000158176026000209/0001581760-26-000209-index.htm",
+   "who": "Director, Life360, Inc."
+  },
+  {
+   "detail": "$1.7M",
+   "entry": {
+    "close": 1.3600000143051147,
+    "date": "2026-12-09",
+    "spy": 724.75
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001159/0001012975-26-001159-index.htm|Docler Holding S.a r.l.",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "PLBY",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053703/000101297526001159/0001012975-26-001159-index.htm",
+   "who": "Director, Playboy, Inc."
+  },
+  {
+   "detail": "$244K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1522002/000147676526000090/0001476765-26-000090-index.htm|Rival Anita J.",
+   "posted": "2026-12-09",
+   "results": {},
+   "status": "tracking",
+   "ticker": "GBDC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1522002/000147676526000090/0001476765-26-000090-index.htm",
+   "who": "Director, GOLUB CAPITAL BDC, Inc."
+  },
+  {
+   "detail": "$273K",
+   "entry": {
+    "close": 2.390000104904175,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1553599/000155359926000004/0001553599-26-000004-index.htm|Flynn Karen",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "QTRX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553599/000155359926000004/0001553599-26-000004-index.htm",
+   "who": "Director, Quanterix Corp"
+  },
+  {
+   "detail": "$372K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000525/0001510281-26-000525-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LEO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000525/0001510281-26-000525-index.htm",
+   "who": "10% owner, BNY MELLON STRATEGIC MUNICIPALS, INC."
+  },
+  {
+   "detail": "$142K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2111739/000162828026078252/0001628280-26-078252-index.htm|Johl Sundip Singh",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "REI",
+   "url": "https://www.sec.gov/Archives/edgar/data/2111739/000162828026078252/0001628280-26-078252-index.htm",
+   "who": "EVP, Chief Financial Officer, RING ENERGY, INC."
+  },
+  {
+   "detail": "$6.1M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1869719/000094562126001516/0000945621-26-001516-index.htm|OCO Capital GP LLC",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "UWMC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1869719/000094562126001516/0000945621-26-001516-index.htm",
+   "who": "10% owner, UWM Holdings Corp"
+  },
+  {
+   "detail": "$310K",
+   "entry": {
+    "close": 19.8700008392334,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000524/0001510281-26-000524-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000524/0001510281-26-000524-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  },
+  {
+   "detail": "$501K",
+   "entry": {
+    "close": 6.929999828338623,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000513/0000895345-26-000513-index.htm|Cardinale Gerald J.",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SKYD",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000513/0000895345-26-000513-index.htm",
+   "who": "Director, Skydance Corp"
+  },
+  {
+   "detail": "$3.1M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021648/0001398344-26-021648-index.htm|KAMFAR RAMIN",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BPRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551047/000139834426021648/0001398344-26-021648-index.htm",
+   "who": "Director, Bluerock Private Real Estate Fund"
+  },
+  {
+   "detail": "$185K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2105018/000110465926136043/0001104659-26-136043-index.htm|Faw Benjamin Taylor",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CTRN",
+   "url": "https://www.sec.gov/Archives/edgar/data/2105018/000110465926136043/0001104659-26-136043-index.htm",
+   "who": "Director, Citi Trends Inc"
+  },
+  {
+   "detail": "$255K",
+   "entry": {
+    "close": 3.3399999141693115,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526492627/0001193125-26-492627-index.htm|Zhao Bin",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "API",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526492627/0001193125-26-492627-index.htm",
+   "who": "Chief Executive Officer, Agora, Inc."
+  },
+  {
+   "detail": "$414K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136068/0001104659-26-136068-index.htm|Shen Ziyu",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ECX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136068/0001104659-26-136068-index.htm",
+   "who": "Chief Executive Officer, ECARX Holdings Inc."
+  },
+  {
+   "detail": "$863K",
+   "entry": {
+    "close": 1.4600000381469727,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002370/0001753926-26-002370-index.htm|Williams Gregg",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "VANI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1624919/000175392626002370/0001753926-26-002370-index.htm",
+   "who": "Director, Vivani Medical, Inc."
+  },
+  {
+   "detail": "$1.1M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1236128/000076406526000123/0000764065-26-000123-index.htm|GONCALVES LOURENCO",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CLF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1236128/000076406526000123/0000764065-26-000123-index.htm",
+   "who": "Chairman and CEO, CLEVELAND-CLIFFS INC."
+  },
+  {
+   "detail": "$1.1M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm|Goncalves Celso L Jr",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CLF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm",
+   "who": "President and CFO, CLEVELAND-CLIFFS INC."
+  },
+  {
+   "detail": "$732K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000028/0001045463-26-000028-index.htm|SCULLY WILLIAM P",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "PRTA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000028/0001045463-26-000028-index.htm",
+   "who": "10% owner, PROTHENA CORP PUBLIC LTD CO"
+  },
+  {
+   "detail": "$100K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1654739/000002799626000143/0000027996-26-000143-index.htm|McCarthy Barry C",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DLX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1654739/000002799626000143/0000027996-26-000143-index.htm",
+   "who": "President & CEO, DELUXE CORP"
+  },
+  {
+   "detail": "$404K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1229508/000119312526493222/0001193125-26-493222-index.htm|TSAKOS NIKOLAOS",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TEN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1229508/000119312526493222/0001193125-26-493222-index.htm",
+   "who": "Chief Executive Officer, TSAKOS ENERGY NAVIGATION LTD"
+  },
+  {
+   "detail": "$286K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2124472/000162828026078400/0001628280-26-078400-index.htm|DEUTSCH ROBERT V",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "OIG",
+   "url": "https://www.sec.gov/Archives/edgar/data/2124472/000162828026078400/0001628280-26-078400-index.htm",
+   "who": "Director, Orion180 Insurance Group Inc."
+  },
+  {
+   "detail": "$116K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1561515/000110465926136241/0001104659-26-136241-index.htm|Ladd Robert T.",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SCM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1561515/000110465926136241/0001104659-26-136241-index.htm",
+   "who": "President and CEO, Stellus Capital Investment Corp"
+  },
+  {
+   "detail": "$205K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1698990/000122198126000007/0001221981-26-000007-index.htm|LARSON JAMES R",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MGY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1698990/000122198126000007/0001221981-26-000007-index.htm",
+   "who": "Director, Magnolia Oil & Gas Corp"
+  },
+  {
+   "detail": "$240K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1623187/000162318726000005/0001623187-26-000005-index.htm|Ward Susan M",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MTDR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1623187/000162318726000005/0001623187-26-000005-index.htm",
+   "who": "Director, Matador Resources Co"
+  },
+  {
+   "detail": "$1.8M",
+   "entry": {
+    "close": 128.5,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000052/0001666120-26-000052-index.htm|Cannon-Brookes Michael",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TEAM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000052/0001666120-26-000052-index.htm",
+   "who": "CEO, Co-Founder, Atlassian Corp"
+  },
+  {
+   "detail": "$202K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1165970/000116597026000008/0001165970-26-000008-index.htm|Lewis Sara Grootwassink",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "WY",
+   "url": "https://www.sec.gov/Archives/edgar/data/1165970/000116597026000008/0001165970-26-000008-index.htm",
+   "who": "Director, WEYERHAEUSER CO"
+  },
+  {
+   "detail": "$775K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1559432/000118268426000030/0001182684-26-000030-index.htm|SIMPSON BOB R",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TXO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1559432/000118268426000030/0001182684-26-000030-index.htm",
+   "who": "Director, TXO Partners, L.P."
+  },
+  {
+   "detail": "$275K",
+   "entry": {
+    "close": 19.8700008392334,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000528/0001510281-26-000528-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000528/0001510281-26-000528-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  },
+  {
+   "detail": "$176K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1511976/000001470726000180/0000014707-26-000180-index.htm|Schmidt John W",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511976/000001470726000180/0000014707-26-000180-index.htm",
+   "who": "President & CEO, Caleres, CALERES INC"
+  },
+  {
+   "detail": "$416K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526493482/0001193125-26-493482-index.htm|GROSS MICHAEL S",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SLRC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1418076/000119312526493482/0001193125-26-493482-index.htm",
+   "who": "See Remarks, SLR Investment Corp."
+  },
+  {
+   "detail": "$257K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000077/0001575965-26-000077-index.htm|SHANKS EARL C",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "GLPI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000077/0001575965-26-000077-index.htm",
+   "who": "Director, Gaming & Leisure Properties, Inc."
+  },
+  {
+   "detail": "$138K",
+   "entry": {
+    "close": 10.220000267028809,
+    "date": "2026-12-10",
+    "spy": 703.5
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000526/0001510281-26-000526-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-10",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ECF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000526/0001510281-26-000526-index.htm",
+   "who": "10% owner, ELLSWORTH GROWTH & INCOME FUND LTD"
+  },
+  {
+   "detail": "$9.8M",
+   "entry": {
+    "close": 7.059999942779541,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm|Cardinale Gerald J.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SKYD",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm",
+   "who": "Director, Skydance Corp"
+  },
+  {
+   "detail": "$32.5M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1454123/000119312526493596/0001193125-26-493596-index.htm|Coliseum Capital Management, LLC",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "UTI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1454123/000119312526493596/0001193125-26-493596-index.htm",
+   "who": "Director, UNIVERSAL TECHNICAL INSTITUTE INC"
+  },
+  {
+   "detail": "$501K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1953932/000162828026078491/0001628280-26-078491-index.htm|Kalnin Christopher P",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BKV",
+   "url": "https://www.sec.gov/Archives/edgar/data/1953932/000162828026078491/0001628280-26-078491-index.htm",
+   "who": "Chief Executive Officer, BKV Corp"
+  },
+  {
+   "detail": "$582K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1838406/000162828026078489/0001628280-26-078489-index.htm|MILLER CHARLES C III",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BKV",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838406/000162828026078489/0001628280-26-078489-index.htm",
+   "who": "Director, BKV Corp"
+  },
+  {
+   "detail": "$1.4M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000530/0001510281-26-000530-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TCPC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000530/0001510281-26-000530-index.htm",
+   "who": "10% owner, BlackRock TCP Capital Corp."
+  },
+  {
+   "detail": "$1.4M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000529/0001510281-26-000529-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LEO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000529/0001510281-26-000529-index.htm",
+   "who": "10% owner, BNY MELLON STRATEGIC MUNICIPALS, INC."
+  },
+  {
+   "detail": "$5.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1912731/000162828026078478/0001628280-26-078478-index.htm|Sanders Richard A",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MELI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912731/000162828026078478/0001628280-26-078478-index.htm",
+   "who": "Director, MERCADOLIBRE INC"
+  },
+  {
+   "detail": "$108K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1730801/000119312526493506/0001193125-26-493506-index.htm|Xiao Wenjie",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730801/000119312526493506/0001193125-26-493506-index.htm",
+   "who": "Chief Executive Officer, LexinFintech Holdings Ltd."
+  },
+  {
+   "detail": "$830K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008421/0000919574-26-008421-index.htm|Casdin Partners Master Fund, L.P.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919480/000091957426008421/0000919574-26-008421-index.htm",
+   "who": "Director, TREELINE BIOSCIENCES, INC."
+  },
+  {
+   "detail": "$153K",
+   "entry": {
+    "close": 2.559999942779541,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526493814/0001193125-26-493814-index.htm|Yang Donghao",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "YSG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526493814/0001193125-26-493814-index.htm",
+   "who": "Chief Financial Officer, Yatsen Holding Ltd"
+  },
+  {
+   "detail": "$518K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136384/0001104659-26-136384-index.htm|Shen Ziyu",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ECX",
+   "url": "https://www.sec.gov/Archives/edgar/data/1965904/000110465926136384/0001104659-26-136384-index.htm",
+   "who": "Chief Executive Officer, ECARX Holdings Inc."
+  },
+  {
+   "detail": "$145K",
+   "entry": {
+    "close": 3.2899999618530273,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1979414/000121390026128617/0001213900-26-128617-index.htm|Heshmatpour Amir F",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NTHI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979414/000121390026128617/0001213900-26-128617-index.htm",
+   "who": "CEO, President, NEONC TECHNOLOGIES HOLDINGS, INC."
+  },
+  {
+   "detail": "$177K",
+   "entry": {
+    "close": 17.100000381469727,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000037/0000935596-26-000037-index.htm|DONEGAL MUTUAL INSURANCE CO",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "DGICA",
+   "url": "https://www.sec.gov/Archives/edgar/data/935596/000093559626000037/0000935596-26-000037-index.htm",
+   "who": "10% owner, DONEGAL GROUP INC"
+  },
+  {
+   "detail": "$913K",
+   "entry": {
+    "close": 4.409999847412109,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2118679/000162828026078546/0001628280-26-078546-index.htm|Vaaler Magnus",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BORR",
+   "url": "https://www.sec.gov/Archives/edgar/data/2118679/000162828026078546/0001628280-26-078546-index.htm",
+   "who": "Chief Financial Officer, Borr Drilling Ltd"
+  },
+  {
+   "detail": "$125K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1346101/000143774926039456/0001437749-26-039456-index.htm|Adnani Amir",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "UEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1346101/000143774926039456/0001437749-26-039456-index.htm",
+   "who": "President and CEO, URANIUM ENERGY CORP"
+  },
+  {
+   "detail": "$104K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2123122/000212312226000005/0002123122-26-000005-index.htm|Ndlovu July",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CMCL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2123122/000212312226000005/0002123122-26-000005-index.htm",
+   "who": "Director, Caledonia Mining Corp Plc"
+  },
+  {
+   "detail": "$156K",
+   "entry": {
+    "close": 51.400001525878906,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000188/0001653242-26-000188-index.htm|Lynch Mark T",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NTB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829065/000165324226000188/0001653242-26-000188-index.htm",
+   "who": "Director, Bank of N.T. Butterfield & Son Ltd"
+  },
+  {
+   "detail": "$275K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000010/0002141866-26-000010-index.htm|Roeder Clinton William",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TISI",
+   "url": "https://www.sec.gov/Archives/edgar/data/2141866/000214186626000010/0002141866-26-000010-index.htm",
+   "who": "Chief Financial Officer, TEAM INC"
+  },
+  {
+   "detail": "$181K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1436519/000090646526000069/0000906465-26-000069-index.htm|Griesemer John F",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "QCRH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436519/000090646526000069/0000906465-26-000069-index.htm",
+   "who": "Director, QCR HOLDINGS INC"
+  },
+  {
+   "detail": "$198K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1568794/000162828026078587/0001628280-26-078587-index.htm|Cumming John D.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CWGL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568794/000162828026078587/0001628280-26-078587-index.htm",
+   "who": "Director, Crimson Wine Group, Ltd"
+  },
+  {
+   "detail": "$198K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026078586/0001628280-26-078586-index.htm|STEINBERG JOSEPH S",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "CWGL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026078586/0001628280-26-078586-index.htm",
+   "who": "Director, Crimson Wine Group, Ltd"
+  },
+  {
+   "detail": "$1.0M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1203674/000119312526494199/0001193125-26-494199-index.htm|KRUSZEWSKI RONALD J",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1203674/000119312526494199/0001193125-26-494199-index.htm",
+   "who": "Chief Executive Officer, STIFEL FINANCIAL CORP"
+  },
+  {
+   "detail": "$109K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1094960/000162828026078596/0001628280-26-078596-index.htm|PRATT GREGORY A",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TG",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094960/000162828026078596/0001628280-26-078596-index.htm",
+   "who": "Director, TREDEGAR CORP"
+  },
+  {
+   "detail": "$502K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2128626/000122520826009592/0001225208-26-009592-index.htm|Kalathur Rajesh",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "VYLR",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128626/000122520826009592/0001225208-26-009592-index.htm",
+   "who": "Director, Vylor Inc."
+  },
+  {
+   "detail": "$2.5M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2169183/000119312526494443/0001193125-26-494443-index.htm|Metaplanet Holdings, Inc.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SUPA",
+   "url": "https://www.sec.gov/Archives/edgar/data/2169183/000119312526494443/0001193125-26-494443-index.htm",
+   "who": "10% owner, Superplanet, Inc."
+  },
+  {
+   "detail": "$150K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2074625/000162828026078612/0001628280-26-078612-index.htm|Isman Adrian",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "BG",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074625/000162828026078612/0001628280-26-078612-index.htm",
+   "who": "Director, Bunge Global SA"
+  },
+  {
+   "detail": "$1.5M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2002512/000119312526494430/0001193125-26-494430-index.htm|Lewinsohn Jonathan",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NONE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2002512/000119312526494430/0001193125-26-494430-index.htm",
+   "who": "Director, Diameter Credit Co"
+  },
+  {
+   "detail": "$116K",
+   "entry": {
+    "close": 2.799999952316284,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526494421/0001193125-26-494421-index.htm|PENN ARTHUR H",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "PNNT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526494421/0001193125-26-494421-index.htm",
+   "who": "Chairman, PENNANTPARK INVESTMENT CORP"
+  },
+  {
+   "detail": "$1.8M",
+   "entry": {
+    "close": 122.2300033569336,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000053/0001666120-26-000053-index.htm|Cannon-Brookes Michael",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TEAM",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666120/000166612026000053/0001666120-26-000053-index.htm",
+   "who": "CEO, Co-Founder, Atlassian Corp"
+  },
+  {
+   "detail": "$11.0M",
+   "entry": {
+    "close": 7.059999942779541,
+    "date": "2026-12-11",
+    "spy": 705.2899780273438
+   },
+   "id": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000520/0000895345-26-000520-index.htm|Cardinale Gerald J.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "SKYD",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041610/000089534526000520/0000895345-26-000520-index.htm",
+   "who": "Director, Skydance Corp"
+  },
+  {
+   "detail": "$414K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2026098/000090019926000003/0000900199-26-000003-index.htm|GLADSTONE DAVID",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "GAIIX",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026098/000090019926000003/0000900199-26-000003-index.htm",
+   "who": "Chief Executive Officer, Gladstone Alternative Income Fund"
+  },
+  {
+   "detail": "$741K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2089064/000121390026129023/0001213900-26-129023-index.htm|Petruzzi Alessandro",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NKLR",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089064/000121390026129023/0001213900-26-129023-index.htm",
+   "who": "Chief Executive Officer, Terra Innovatum Global N.V."
+  },
+  {
+   "detail": "$261K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000080/0001183010-26-000080-index.htm|Hoffmann David Henry",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LEE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2111899/000118301026000080/0001183010-26-000080-index.htm",
+   "who": "Director, LEE ENTERPRISES, Inc"
+  },
+  {
+   "detail": "$26.3M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/2012136/000110465926136612/0001104659-26-136612-index.htm|Apollo Principal Holdings B, L.P.",
+   "posted": "2026-12-11",
+   "results": {},
+   "status": "tracking",
+   "ticker": "NONE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012136/000110465926136612/0001104659-26-136612-index.htm",
+   "who": "10% owner, Diameter Credit Co"
+  },
+  {
+   "detail": "$1.5M",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000537/0001510281-26-000537-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-12",
+   "results": {},
+   "status": "tracking",
+   "ticker": "TCPC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000537/0001510281-26-000537-index.htm",
+   "who": "10% owner, BlackRock TCP Capital Corp."
+  },
+  {
+   "detail": "$164K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000536/0001510281-26-000536-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-12",
+   "results": {},
+   "status": "tracking",
+   "ticker": "LEO",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000536/0001510281-26-000536-index.htm",
+   "who": "10% owner, BNY MELLON STRATEGIC MUNICIPALS, INC."
+  },
+  {
+   "detail": "$493K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000535/0001510281-26-000535-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-12",
+   "results": {},
+   "status": "tracking",
+   "ticker": "JOF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000535/0001510281-26-000535-index.htm",
+   "who": "10% owner, JAPAN SMALLER CAPITALIZATION FUND INC"
+  },
+  {
+   "detail": "$183K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000531/0001510281-26-000531-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-12",
+   "results": {},
+   "status": "tracking",
+   "ticker": "ECF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000531/0001510281-26-000531-index.htm",
+   "who": "10% owner, ELLSWORTH GROWTH & INCOME FUND LTD"
+  },
+  {
+   "detail": "$206K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526494930/0001193125-26-494930-index.htm|Zhao Bin",
+   "posted": "2026-12-12",
+   "results": {},
+   "status": "tracking",
+   "ticker": "API",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843236/000119312526494930/0001193125-26-494930-index.htm",
+   "who": "Chief Executive Officer, Agora, Inc."
+  },
+  {
+   "detail": "$288K",
+   "entry": null,
+   "id": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000538/0001510281-26-000538-index.htm|Saba Capital Management, L.P.",
+   "posted": "2026-12-12",
+   "results": {},
+   "status": "tracking",
+   "ticker": "MXF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510281/000151028126000538/0001510281-26-000538-index.htm",
+   "who": "10% owner, MEXICO FUND INC"
+  }
+ ],
+ "board": {
+  "content": "103d7bc7b5748f83",
+  "hook": "d96e6d6d8090f02d",
+  "message_id": "1577003805730545688"
+ },
+ "priced_on": "2026-12-11"
+}
