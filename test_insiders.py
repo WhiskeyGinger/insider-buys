@@ -76,6 +76,15 @@ class Run(unittest.TestCase):
         r=I.run('H',NOW,bad,self.send,self.p); self.assertEqual(r['feed_entries'],0); self.assertTrue(r['errors'])
     def test_sample_labelled(self): self.assertTrue(I.sample(NOW)['embeds'][0]['title'].startswith('🧪 SAMPLE'))
 
+class Implausible(unittest.TestCase):
+    def test_typo_sized_buys_are_dropped(self):
+        self.assertTrue(I.implausible(3226569526.5,False)); self.assertTrue(I.implausible(1.2e9,True))
+        self.assertTrue(I.implausible(300e6,False)); self.assertFalse(I.implausible(300e6,True)); self.assertFalse(I.implausible(11e6,False))
+        st={'buys':[{'at':'2026-12-01T00:00:00+00:00','owner':'A','role':'Director','company':'Loop','ticker':'LOOP','value':3226569526.5},
+                    {'at':'2026-12-01T00:00:00+00:00','owner':'B','role':'Director','company':'Bio','ticker':'BHVN','value':11e6}]}
+        r=I.recap_data(st,dt.datetime(2026,12,6,tzinfo=dt.timezone.utc))
+        self.assertEqual([x['ticker'] for x in r['buys']],['BHVN'])
+
 if __name__=='__main__': unittest.main()
 
 
