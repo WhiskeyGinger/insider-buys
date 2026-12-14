@@ -18,7 +18,12 @@ class Card(unittest.TestCase):
         self.assertEqual(I.short_role({'title':'','director':True}),'Director')
     @unittest.skipUnless(cardkit.chrome(),'needs Chrome (present on GitHub runners)')
     def test_real_render(self):
-        p=cardkit.render(I.card_html(B,'2026-11-26',3),'t.png',I.CARD_H)
+        # A cold Chrome start on a busy runner sometimes takes longer than 40 s (Dec 9 failure); the real run
+        # falls back to a text post then, so retry here instead of failing the whole hourly check.
+        p=None
+        for _ in range(3):
+            p=cardkit.render(I.card_html(B,'2026-11-26',3),'t.png',I.CARD_H,timeout=90)
+            if p: break
         self.assertTrue(p); self.assertEqual(open(p,'rb').read(4),b'\x89PNG')
 
 class Deliver(unittest.TestCase):
