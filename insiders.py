@@ -200,6 +200,7 @@ def short_role(o):
     """'Chief Executive Officer' -> 'CEO' for the picture card headline."""
     t=(o.get('title') or '').lower()
     for keys,label in ((('chief executive','ceo'),'CEO'),(('chief financial','cfo'),'CFO'),(('chief operating','coo'),'COO'),
+                       (('vice president','vice-president','evp','svp'),'VP'),(('vice chair',),'Vice Chair'),
                        (('president',),'President'),(('chair',),'Chair'),(('founder',),'Founder')):
         if any(k in t for k in keys): return label
     if o.get('officer'): return 'Officer'
