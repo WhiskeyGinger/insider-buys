@@ -100,3 +100,12 @@ class WhyLine(unittest.TestCase):
         self.assertIn('pre-scheduled', I.why_line(self.b(plan=True), 3))
         self.assertIn('A big bet', I.why_line(self.b(value=2_500_000), 1))
         self.assertTrue(I.why_line(self.b(), 1).startswith('💡 **Why it matters:**'))
+
+    def test_vice_president_is_not_the_president(self):
+        import insiders as I
+        vp=self.b(owner={'name':'JOHN DOE','title':'Sr. Vice President, Treasurer','officer':True})
+        self.assertEqual(I.short_role(vp['owner']),'VP')
+        self.assertNotIn('President knows', I.why_line(vp, 1))
+        self.assertEqual(I.short_role({'title':'Vice Chairman'}),'Vice Chair')
+        self.assertEqual(I.short_role({'title':'President and CEO'}),'CEO')
+        self.assertEqual(I.short_role({'title':'President'}),'President')
